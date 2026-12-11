@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T08:48:02.309Z",
-  "updatedAtBJ": "2026-12-11 16:48:02",
-  "nextRefreshAt": "2026-12-11T10:00:00.000Z",
-  "nextRefreshBJ": "2026-12-11 18:00:00",
+  "updatedAt": "2026-12-11T11:24:22.973Z",
+  "updatedAtBJ": "2026-12-11 19:24:22",
+  "nextRefreshAt": "2026-12-11T14:00:00.000Z",
+  "nextRefreshBJ": "2026-12-11 22:00:00",
   "totalCount": 200,
   "categoryCount": 10,
   "categories": [
@@ -19,15 +19,15 @@
     "中国"
   ],
   "categoryStats": {
-    "科技": 46,
-    "金融": 24,
-    "Web3": 15,
-    "中国": 20,
-    "经济": 15,
-    "政治": 19,
-    "潮流": 19,
+    "科技": 40,
+    "金融": 22,
+    "国际": 38,
     "区块链": 10,
-    "国际": 32
+    "Web3": 17,
+    "政治": 20,
+    "中国": 20,
+    "经济": 13,
+    "潮流": 20
   },
   "articles": [
     {
@@ -39,7 +39,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T11:14:54.000Z",
       "summary": "",
-      "hotness": 1692
+      "hotness": 1807
     },
     {
       "title": "GitLab pushes a prompt injection to every instance",
@@ -50,7 +50,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T20:13:06.000Z",
       "summary": "",
-      "hotness": 1254
+      "hotness": 1365
     },
     {
       "title": "Bring back netbooks please",
@@ -61,7 +61,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T20:48:43.000Z",
       "summary": "",
-      "hotness": 1154
+      "hotness": 1312
     },
     {
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -72,7 +72,7 @@
       "category": "科技",
       "publishTime": "2026-12-11T02:39:54.000Z",
       "summary": "",
-      "hotness": 1063
+      "hotness": 1301
     },
     {
       "title": "Gemini Transcribe 1",
@@ -83,18 +83,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T17:17:34.000Z",
       "summary": "",
-      "hotness": 1044
-    },
-    {
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T20:01:47.000Z",
-      "summary": "",
-      "hotness": 942
+      "hotness": 1077
     },
     {
       "title": "Evangelion UI",
@@ -105,7 +94,18 @@
       "category": "科技",
       "publishTime": "2026-12-10T18:28:53.000Z",
       "summary": "",
-      "hotness": 903
+      "hotness": 1057
+    },
+    {
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-10T20:01:47.000Z",
+      "summary": "",
+      "hotness": 1042
     },
     {
       "title": "The vulnerability flood is 40 years of technical debt [pdf]",
@@ -116,7 +116,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T19:17:07.000Z",
       "summary": "",
-      "hotness": 727
+      "hotness": 792
     },
     {
       "title": "Is your son an open source AI hacker?",
@@ -127,51 +127,18 @@
       "category": "科技",
       "publishTime": "2026-12-11T05:00:21.000Z",
       "summary": "",
-      "hotness": 462
+      "hotness": 721
     },
     {
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "Hacker News",
       "sourceIcon": "💻",
       "lang": "en",
       "category": "科技",
-      "publishTime": "2026-12-09T14:48:54.000Z",
+      "publishTime": "2026-12-10T11:40:19.000Z",
       "summary": "",
-      "hotness": 454
-    },
-    {
-      "title": "Visualizing code helps a lot",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T20:24:57.000Z",
-      "summary": "",
-      "hotness": 417
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T14:04:16.000Z",
-      "summary": "",
-      "hotness": 390
-    },
-    {
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-11T01:42:06.000Z",
-      "summary": "",
-      "hotness": 386
+      "hotness": 669
     },
     {
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
@@ -182,7 +149,51 @@
       "category": "科技",
       "publishTime": "2026-12-11T01:58:35.000Z",
       "summary": "",
-      "hotness": 358
+      "hotness": 542
+    },
+    {
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-09T14:48:54.000Z",
+      "summary": "",
+      "hotness": 485
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-11T01:42:06.000Z",
+      "summary": "",
+      "hotness": 463
+    },
+    {
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-10T20:24:57.000Z",
+      "summary": "",
+      "hotness": 449
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-10T14:04:16.000Z",
+      "summary": "",
+      "hotness": 399
     },
     {
       "title": "Grafana introduces open-weight models for Observability",
@@ -193,18 +204,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T19:37:37.000Z",
       "summary": "",
-      "hotness": 310
-    },
-    {
-      "title": "German restaurant serves up the full grandma experience",
-      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T20:05:21.000Z",
-      "summary": "",
-      "hotness": 308
+      "hotness": 353
     },
     {
       "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
@@ -215,7 +215,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T23:32:35.000Z",
       "summary": "",
-      "hotness": 283
+      "hotness": 329
     },
     {
       "title": "How Boom Supersonic is building a jet engine from scratch [video]",
@@ -226,51 +226,7 @@
       "category": "科技",
       "publishTime": "2026-12-10T19:46:01.000Z",
       "summary": "",
-      "hotness": 283
-    },
-    {
-      "title": "Art is best seen in person",
-      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T19:40:09.000Z",
-      "summary": "",
-      "hotness": 241
-    },
-    {
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-11T00:31:36.000Z",
-      "summary": "",
-      "hotness": 219
-    },
-    {
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T20:06:35.000Z",
-      "summary": "",
-      "hotness": 168
-    },
-    {
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T19:39:30.000Z",
-      "summary": "",
-      "hotness": 162
+      "hotness": 319
     },
     {
       "title": "How to Make Real Pixel Art Games with AI",
@@ -281,7 +237,40 @@
       "category": "科技",
       "publishTime": "2026-12-11T06:19:26.000Z",
       "summary": "",
-      "hotness": 134
+      "hotness": 295
+    },
+    {
+      "title": "Art is best seen in person",
+      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-10T19:40:09.000Z",
+      "summary": "",
+      "hotness": 276
+    },
+    {
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-11T00:31:36.000Z",
+      "summary": "",
+      "hotness": 252
+    },
+    {
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-10T19:39:30.000Z",
+      "summary": "",
+      "hotness": 184
     },
     {
       "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
@@ -292,29 +281,7 @@
       "category": "科技",
       "publishTime": "2026-12-11T04:39:47.000Z",
       "summary": "",
-      "hotness": 92
-    },
-    {
-      "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
-      "url": "https://circuitplan.com/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-09T04:42:53.000Z",
-      "summary": "",
-      "hotness": 33
-    },
-    {
-      "title": "TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation",
-      "url": "https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-08T14:08:22.000Z",
-      "summary": "",
-      "hotness": 30
+      "hotness": 138
     },
     {
       "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
@@ -325,17 +292,743 @@
       "category": "科技",
       "publishTime": "2026-12-09T11:32:07.000Z",
       "summary": "",
-      "hotness": 17
+      "hotness": 59
     },
     {
-      "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
+      "url": "https://circuitplan.com/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-09T04:42:53.000Z",
+      "summary": "",
+      "hotness": 56
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-11T08:17:03.000Z",
+      "summary": "",
+      "hotness": 46
+    },
+    {
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-09T09:57:31.000Z",
+      "summary": "",
+      "hotness": 30
+    },
+    {
+      "title": "Tensordyne is making AI more efficient using logarithms",
+      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-09T06:11:44.000Z",
+      "summary": "",
+      "hotness": 16
+    },
+    {
+      "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T11:20:15.000Z",
+      "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
+      "hotness": 10
+    },
+    {
+      "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+      "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "sourceIcon": "🇬🇧",
+      "lang": "zh",
+      "category": "国际",
+      "publishTime": "2026-12-11T11:19:33.000Z",
+      "summary": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。",
+      "hotness": 10
+    },
+    {
+      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T11:16:20.000Z",
+      "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+      "hotness": 10
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T11:15:53.000Z",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "hotness": 10
+    },
+    {
+      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+      "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "sourceIcon": "🪙",
+      "lang": "en",
+      "category": "区块链",
+      "publishTime": "2026-12-11T11:08:00.000Z",
+      "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
+      "hotness": 10
+    },
+    {
+      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+      "source": "CoinDesk",
+      "sourceIcon": "₿",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-11T11:02:33.000Z",
+      "summary": "A Sunday close below $46,492 would break the 2022 record after nine consecutive weekly losses erased roughly 46% of bitcoin’s value.",
+      "hotness": 10
+    },
+    {
+      "title": "Bitcoin is close to setting a record 10th straight weekly loss - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG9NRkl5ZXQyY0R4OWItckFzQUo0d2hyOXpXckNEWW9MMm13ZU1MZnJTWFlBdDlVZ1ZJem9qZEVUZTB4MGNGTGdWUF9hMFhzeFp0RUdzZFF4R0VlV0F3WUxXVjdaV3RCQnhvbngwclBMZ21FNEk4eThWQV9heVFFSUc3SjFoMDNpT3RiQkMyYmFVaDF1NWFlc0dnV3VydFlKd012RXR5Qy1jQTlmV0Q2anU1WkVFczExcDg5YUxhZVBteU52?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-11T11:02:33.000Z",
+      "summary": "Bitcoin is close to setting a record 10th straight weekly loss  CoinDesk",
+      "hotness": 10
+    },
+    {
+      "title": "Turbulent day in Congress leaves chunks of Trump agenda in limbo",
+      "url": "https://thehill.com/homenews/administration/6273549-gop-trump-agenda-limbo-ndaa-farm-bill/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T11:00:00.000Z",
+      "summary": "As the slimmed-down House funding bill’s passage appears all but inevitable, it’s unclear whether Republicans will be able to pass other pieces of President Trump’s agenda before the party relinquishes its majority to Democrats.  The funding bill is the only true “must-pass” bill of the lame duck se",
+      "hotness": 10
+    },
+    {
+      "title": "Even a Gen Z congressman is struggling to buy a home. Now he wants to change that",
+      "url": "https://thehill.com/the-120/6273312-frost-schiff-introduce-housing-bill/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T11:00:00.000Z",
+      "summary": "Democrats are preparing to tackle the growing costs of home ownership for young people when they take power in January. Rep. Maxwell Frost (D-Fla.), the first Generation Z member of Congress, will be at the forefront.  Frost and Sen. Adam Schiff (D-Calif.) on Thursday introduced the Home By 30 Act o",
+      "hotness": 10
+    },
+    {
+      "title": "The Memo: Trump grows frustrated as economic woes escalate",
+      "url": "https://thehill.com/homenews/analysis/6273518-trump-economy-inflation-federal-reserve-midterms/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T11:00:00.000Z",
+      "summary": "President Trump is beset by a sea of economic troubles — and he’s not happy about it.  “The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE!,” Trump proclaimed in a social media post on Thursday afternoon.  The merits ",
+      "hotness": 10
+    },
+    {
+      "title": "Netherlands makes final push to block new restrictions on chipmaking tools",
+      "url": "https://thehill.com/policy/technology/6273598-netherlands-opposes-match-act/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T11:00:00.000Z",
+      "summary": "The Netherlands is making a last-ditch effort to block legislation cracking down on sales of high-end chipmaking equipment abroad, which appears poised to clear Congress as part of a year-end defense bill.  The Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, is one of th",
+      "hotness": 10
+    },
+    {
+      "title": "Gadi Eisenkot inherits US-Israel relationship badly damaged in Netanyahu era",
+      "url": "https://thehill.com/policy/international/6273153-eisenkot-us-israel-relationship-netanyahu/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T11:00:00.000Z",
+      "summary": "Gadi Eisenkot was voted in as Israel’s prime minister on Thursday, marking a new era in the country and an opportunity to reset relations with the U.S. that were badly damaged during the tenure of Benjamin Netanyahu.  President Trump has already endorsed Eisenkot’s leadership, calling him “excellent",
+      "hotness": 10
+    },
+    {
+      "title": "Republicans trade blame after Trump agenda fizzles in lame-duck session",
+      "url": "https://thehill.com/homenews/senate/6273428-trump-agenda-plans-collapse/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T11:00:00.000Z",
+      "summary": "The collapse of an ambitious plan to pass as much of President Trump’s agenda as possible before Republicans lose control of Congress in January has left Republicans blaming each other over what went wrong. Senate Majority Leader John Thune (R-S.D.) crafted an ambitious plan to pass tens of billions",
+      "hotness": 10
+    },
+    {
+      "title": "Commentary: Bitcoin has often been declared dead. This time is it for real? - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlVubFJkYi1QRTJseC1mYXgzWkpXYzRHbUFNZGRwZVZRLUJfLXJYM2htYjNxOXNzc1prMHhPRnZUM2wzbE1qRlRXelhuMURUMlRjaFh6VFBfZTVVbVlHYl9rUVpWdzlYekJ3UmV5Z0JKV20xcWRyc1F4RURSX3JPQ29YMWJfUGtGRDY1YzRwVW53QTk0SkY5MnJhcGtVdU9VLTlpY2JvOEp4QjBjTU9RVWRCU1ZRUQ?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-11T11:00:00.000Z",
+      "summary": "Commentary: Bitcoin has often been declared dead. This time is it for real?  Los Angeles Times",
+      "hotness": 10
+    },
+    {
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T10:58:42.000Z",
+      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+      "hotness": 10
+    },
+    {
+      "title": "India news: New H-1B visa salary requirements could hit Indian workers",
+      "url": "https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "sourceIcon": "🇩🇪",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T10:54:00.000Z",
+      "summary": "The Trump administration is raising minimum wage thresholds for H-1B and other employment-based visas. Indians accounted for nearly 70% of approved H-1B petitions last year. DW has more.",
+      "hotness": 10
+    },
+    {
+      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T10:47:02.000Z",
+      "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’\n\nLIVE: Australia cyber-attacks – latest news and updates\n\nGet our breaking news email, free app or daily news podcast\n\nThe prime minister, Anthony Albanese, says he know",
+      "hotness": 10
+    },
+    {
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceIcon": "📈",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T10:47:00.000Z",
+      "summary": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+      "hotness": 10
+    },
+    {
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
       "source": "CNBC Top News",
       "sourceIcon": "💰",
       "lang": "en",
       "category": "金融",
-      "publishTime": "2026-12-11T08:44:12.000Z",
-      "summary": "Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "publishTime": "2026-12-11T10:43:59.000Z",
+      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "hotness": 10
+    },
+    {
+      "title": "避免政府停摆 美参议院改审众院版拨款法案 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJVSlh0cEVFTjZSOXFmZHQ2TER6Qi1mbkY2LS1TUDVtazUyQVAwMVhUdFlNcDlSclFZQ2RYeG1ESEgyMWtKcm1lYXEtdE1zX1QxR051dkEyX3JXUEViTV9nWEMxRkFQSkVXWW15SEFESjg3XzJZcURoYUtpYWJzR1QtY3NmUGs2Vm9OcjIyb1FHXzZtU3J5eUdB?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T10:39:56.000Z",
+      "summary": "避免政府停摆 美参议院改审众院版拨款法案  新华网客户端在Google 新闻上查看更多头条新闻和观点",
+      "hotness": 10
+    },
+    {
+      "title": "王沪宁出席纪念西安事变90周年座谈会并讲话 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YR3pUTWV4WmtXd0s5UmxVWEoyTHBzYWgtbnQ5aVNvZnUwYTBjS2laM01VZnhfNjVFa0FBYV95cXllaWpocUZBSGJNQ0x5T0FfT1VOUnFiZy1PVWJTbGtoRmh1bTRFamhRZUZGeGlwWVBqYnFRVktV?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T10:37:14.000Z",
+      "summary": "王沪宁出席纪念西安事变90周年座谈会并讲话  新华网在Google 新闻上查看更多头条新闻和观点",
+      "hotness": 10
+    },
+    {
+      "title": "Immigration systems breach exposes high-profile travel documents",
+      "url": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "sourceIcon": "🇩🇪",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T10:33:00.000Z",
+      "summary": "A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals.",
+      "hotness": 10
+    },
+    {
+      "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+      "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T10:32:12.000Z",
+      "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week\nA young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived.\nPunch, a one-year-old Japanese macaque, d",
+      "hotness": 10
+    },
+    {
+      "title": "Live news: Oil slides 4% as bitcoin trades around $48,000",
+      "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+      "source": "CoinDesk",
+      "sourceIcon": "₿",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-11T10:27:34.000Z",
+      "summary": "WTI fell to around $78 a barrel and the dollar index slipped back to just above 105, while Bitcoin traded below $48,000 and Nasdaq 100 futures edged higher.",
+      "hotness": 10
+    },
+    {
+      "title": "防卫相称在北海道部署导弹并无军事对抗意图 - 共同网",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xVW1WeWR2cGgzUFRmRG54Zy1QZi1wajFydURmZk1mZzRyRVhINS1qRzI1MzBrTDRsNUk4Yllodk9ZMXVjUXhjN19QSDU3WG82N3VaMlBudw?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T10:25:12.000Z",
+      "summary": "防卫相称在北海道部署导弹并无军事对抗意图  共同网在Google 新闻上查看更多头条新闻和观点",
+      "hotness": 10
+    },
+    {
+      "title": "What is a US government shutdown?",
+      "url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "sourceIcon": "🇩🇪",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T10:09:00.000Z",
+      "summary": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?",
+      "hotness": 10
+    },
+    {
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+      "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "sourceIcon": "🇬🇧",
+      "lang": "zh",
+      "category": "国际",
+      "publishTime": "2026-12-11T10:07:58.000Z",
+      "summary": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」",
+      "hotness": 10
+    },
+    {
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Politics",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T10:07:51.000Z",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "hotness": 10
+    },
+    {
+      "title": "雪线跨过长江，河南湖北等地局地将迎大暴雪 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAydHhELWtYVDY0Y2tNR3paeFp3TVh0WHE5cEVndVZ5emVpblJtRVRoV1Z5UWQyaS1ZOFdxLVc1Tjk0amd1enFHcGJKVWw5MWxUZW9qRnJCTGpqZlNrVzNrbjFxS09mSEdO?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T10:04:46.000Z",
+      "summary": "雪线跨过长江，河南湖北等地局地将迎大暴雪  中国新闻网在Google 新闻上查看更多头条新闻和观点",
+      "hotness": 10
+    },
+    {
+      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+      "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "sourceIcon": "🪙",
+      "lang": "en",
+      "category": "区块链",
+      "publishTime": "2026-12-11T10:02:35.000Z",
+      "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
+      "hotness": 10
+    },
+    {
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "url": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceIcon": "📈",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T10:02:00.000Z",
+      "summary": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.",
+      "hotness": 10
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceIcon": "📈",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T10:00:00.000Z",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "hotness": 10
+    },
+    {
+      "title": "Federal THC ban is a buzzkill for customers and businesses - NPR",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOME13Z2Z6NzQwMkpqWC1UbXZMZWpxbUVqWFJUT2RPeVlhUXR0R3A5em93TE9aVGV1X0hWQ3M0SUdISUJzbm0tT3JZWkpsSzNHdVpfbGswRERiUjJjUmh5bzI3SVA2TjN4UDBRSHA4TWZ5ZTBKSHVNMzVnMkc1SFdScg?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-11T10:00:00.000Z",
+      "summary": "Federal THC ban is a buzzkill for customers and businesses  NPR\nNew federal hemp restrictions leave Lowcountry businesses scrambling as customers stock up  WCIV\nShoppers stock up on THC drinks day before federal restrictions take effect  6abc Philadelphia\nFederal THC ban takes effect Friday  Axios\nT",
+      "hotness": 10
+    },
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T09:53:07.000Z",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "hotness": 10
+    },
+    {
+      "title": "Maserati Charts Its Next Era With the Tridente Concept and a Resurrected Levante",
+      "url": "https://hypebeast.com/2026/12/maserati-tridente-concept-emotional-modernity-levante-2028",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T09:51:06.000Z",
+      "summary": "Summary\nMaserati unveils the Tridente gull-wing concept alongside a revived 2028 Levante SUV.Both models showcase tactile “Emotional Modernity” styling and Nettuno V6 power.Italian craftsmanship anchors the lineup alongside Chinese EV partnerships.\nUnveiled in Modena to celebrate the centenary of it",
+      "hotness": 10
+    },
+    {
+      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T09:45:23.000Z",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "hotness": 10
+    },
+    {
+      "title": "'Dune: Part Three' Debuts With a 78% Rotten Tomatoes Score Ahead of Theatrical Release",
+      "url": "https://hypebeast.com/2026/12/dune-part-three-debuts-78-percent-rotten-tomatoes-score-ahead-of-theatrical-release",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T09:45:17.000Z",
+      "summary": "Summary\nDenis Villeneuve’s 'Dune: Part Three' has debuted with a 78% score on Rotten Tomatoes based on 89 critic reviewsWhile ranking below 'Dune' (83%) and 'Dune: Part Two' (92%), the finale still more than doubles David Lynch’s 1984 adaptation (36%) and outpaces HBO’s 'Dune: Prophecy' (64%)Starrin",
+      "hotness": 10
+    },
+    {
+      "title": "Significant surge in migration thorough Canary Islands: Frontex",
+      "url": "https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "sourceIcon": "🇩🇪",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T09:41:00.000Z",
+      "summary": "Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the European Union.",
+      "hotness": 10
+    },
+    {
+      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T09:37:53.000Z",
+      "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia\nTropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern",
+      "hotness": 10
+    },
+    {
+      "title": "James Cameron Inks Exclusive Film and TV Deal With Skydance",
+      "url": "https://hypebeast.com/2026/12/james-cameron-inks-exclusive-film-tv-deal-with-skydance-announcement",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T09:34:35.000Z",
+      "summary": "Summary\nJames Cameron and his production company Lightstorm have signed an exclusive overall partnership with Skydance spanning film and televisionUnder the pact, the filmmaker will develop, write, and produce original projects while directing two event-scale theatrical tentpolesThe deal follows Sky",
+      "hotness": 10
+    },
+    {
+      "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceIcon": "📈",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T09:32:00.000Z",
+      "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+      "hotness": 10
+    },
+    {
+      "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
+      "url": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "sourceIcon": "🇩🇪",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T09:23:00.000Z",
+      "summary": "Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutang went viral.",
+      "hotness": 10
+    },
+    {
+      "title": "Trapstar Brings \"Doomsday\" to the Streets With a Three-Piece Sneaker Collection",
+      "url": "https://hypebeast.com/2026/12/trapstar-marvel-doomsday-collaboration-release-info",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T09:18:46.000Z",
+      "summary": "Name: Trapstar Doomsday Tri-Speed 3000, Cyclops, Black PantherMSRP: TBCRelease Date: December 17Where to Buy: TrapsterTrapstar and Marvel are joining forces once again, this time to debut an all-new three-sneaker capsule ahead of Avengers: Doomsday. Following the momentum of the West London imprint'",
+      "hotness": 10
+    },
+    {
+      "title": "Germany news: CDU votes to expel Mohring over AfD government role",
+      "url": "https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "sourceIcon": "🇩🇪",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T09:18:00.000Z",
+      "summary": "Mike Mohring, a former state leader from Friedrich Merz's CDU party, has taken a job in Saxony-Anhalt's new AfD government. Now the party board has voted to kick him out. DW has more.",
+      "hotness": 10
+    },
+    {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "sourceIcon": "🪙",
+      "lang": "en",
+      "category": "区块链",
+      "publishTime": "2026-12-11T09:14:53.000Z",
+      "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
+      "hotness": 10
+    },
+    {
+      "title": "中国成功发射高分七号02星 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtVENUYmF0TFl5WkJYa0pUbGk0dTFLU3dnMnlvSUZqT3RXOXRWRWNOTjJudGRVdlBJcU1EMzlySFhGbEZTV3lCRXBIdDU0UDlpeWFDSUYxLTF1LUFRdy1XLXZaSXN1UXdZ?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T09:12:30.000Z",
+      "summary": "中国成功发射高分七号02星  中国新闻网\n长四乙火箭成功发射高分七号02卫星，将提供高精度遥感数据  ThePaper.cn\n我国成功发射高分七号02星  中国日报网\n一箭入轨！我国成功发射高分七号02星：中国航天再传捷报  驱动之家\n我国成功发射高分七号 02 星  Sohu",
+      "hotness": 10
+    },
+    {
+      "title": "Seoul Ease Meets Tokyo Camo in the Debut AAPE and emis Collection",
+      "url": "https://hypebeast.com/2026/12/seoul-ease-meets-tokyo-camo-in-the-debut-aape-and-emis-collection",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T09:08:18.000Z",
+      "summary": "Tokyo streetwear staple AAPE BY A BATHING APE® is teaming up with Seoul-based fashion and lifestyle label emis to debut their first-ever collaboration. Merging Tokyo’s unmistakable streetwear DNA with Seoul’s contemporary, Y2K-inflected casualwear, the debut AAPE × emis capsule delivers a vibrant, r",
+      "hotness": 10
+    },
+    {
+      "title": "现货黄金涨幅扩大至1% - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXRjcHdUWVB1U3VvUmdaUXhtUTYwZ0ZIU3Q0RUU3YWJ4YjJUbGJVcnR4RWhFTlZMQTdjSllHelVBZUM1NkhmcE9peDhuLThHQ296OXVHd053Sk5qTUk0SmhIam5OcDVDdlJ0M0VQbDFmSzNpUmp0SlNyQ2w4TDBCdnh1cjhjdi1a?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T09:08:12.000Z",
+      "summary": "现货黄金涨幅扩大至1%  Sohu\n出行必看！抚州城际公交12月最新班次时刻表  凤凰网江西\n突发 | 油价、金价、银价，大跌！  ThePaper.cn\n美联储再度加息25个基点，黄金“猴相”十足  新浪财经_金融信息服务商\n国际金价和银价跳水 金价跌破每盎司3800美元  新京报",
+      "hotness": 10
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge",
+      "sourceIcon": "📱",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-11T09:07:13.000Z",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company",
+      "hotness": 10
+    },
+    {
+      "title": "出身移民后裔，儿子在加沙战争中阵亡——以色列新总理加迪·艾森科特何许人也？ - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORG1ZU0RpWVJtanpoR2NnTHliQ3k5RU9DSDBGYVpMdmNxeXBtMUQ5cjFGZGpvclF0WDBTS1o3SmluRVBXSVlUWlBnN0F3a29qYllHQjduVnYtcWFtTUZ2dTM3Zk5tczhnc3JXV1Y2aWN6UFM4aUFFbEU2M3I0aHBtd0pfaEhJM2tpZUlSb0pvRTVUWS1tT3BZX0hUS1VzN0ZYMHdyQllsTE9yRjJhbjN1RDNtLURWS1FnQjZYVTdVdDZteTV5WERya0NqMDVKUWc5R2Z5cmotdGRZRWhFZHlYa1dOUHI3NjEzVVJfT3F6T3hBNHQ3Q3ZhdjRoQk7SAfwBQVVfeXFMTm5uUG8xM05EazhCUUl6LWpBSWFyc3RSckgySk1rY05vZU9RSmN2M1RBVmRRbkhzNGhWYWt3QjRiaFMzT2dzUXNReV8zcWE1bFlMemNwSER3ZkRINC1vN1BZclhSNHlPTkpjQlR2VndKY0NvbjNLWS12bFh3SUtRSmZ0TmsyRTZaQ002TDZxM0V6X1h0NjVUV21PSWc3d0pjd1Jxb3JtUlVNcGN5MXZXWHFFSWlQb3Z2UTEtaUhhaE9tUm01QTl0aXBKd1duV1l3NV85ZWN6WkRzc1oySHFldUNHVDUwWkIzUjZKazA4TndySnpfUWUwX0lMQW4y?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T09:06:09.000Z",
+      "summary": "出身移民后裔，儿子在加沙战争中阵亡——以色列新总理加迪·艾森科特何许人也？  DW.com\n观天下·人物丨艾森科特：以色列又一位“将军总理”--国际  人民网\n内塔尼亚胡“走人” 新政府如何站稳脚跟  中国青年网\n以色列新总理的小儿子、一个侄子和一个外甥均在战时阵亡  新浪财经_金融信息服务商\n美以伊局势：内塔尼亚胡下台；特朗普称美国正赢得对伊战争，此时不能撤军；普京透露俄罗斯援助伊朗内情  ThePaper.cn",
+      "hotness": 10
+    },
+    {
+      "title": "Ohio House lawmakers advance crypto ATM regulations - Ohio Capital Journal",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjRab0NUamhBZU5zR3FVRG9OMVNydUJ2RG1CR2s0SnhLNzl1VlJ3UlpvZFhPbGtjcnpzMmpsQ1NHcU55OE5wRGlVanczcy15eXNCUE5ULUdhSFIxcG50Y05QeFhpYTdjMHJZVGVrRkdFVmU3M05nSFBsbmw5ek40NXZ2WFRiMHlTLVh4TWhsVVp4MG9lNlZGZll3?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-11T09:03:26.000Z",
+      "summary": "Ohio House lawmakers advance crypto ATM regulations  Ohio Capital Journal",
+      "hotness": 10
+    },
+    {
+      "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+      "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "sourceIcon": "🇬🇧",
+      "lang": "zh",
+      "category": "国际",
+      "publishTime": "2026-12-11T09:01:26.000Z",
+      "summary": "案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。",
+      "hotness": 10
+    },
+    {
+      "title": "Volt Accents Highlight the Returning Nike Air VaporMax Plus \"Just Do It\"",
+      "url": "https://hypebeast.com/2026/12/nike-air-vapormax-plus-just-do-it-ja5336-010-official-look-release-info",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T09:00:22.000Z",
+      "summary": "Summary\nNike is bringing back the Air VaporMax Plus \"Just Do It\" in a Black, White, and Volt colorwayUpdating the silhouette's classic heel detail, the pair replaces the familiar Tuned Air badge with a \"JDI\" emblem alongside slogan hits on the tongues, insoles, and spare lacesPriced at $220 USD, the",
+      "hotness": 10
+    },
+    {
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-11T09:00:01.000Z",
+      "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+      "hotness": 10
+    },
+    {
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-11T08:58:59.000Z",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "hotness": 10
+    },
+    {
+      "title": "Summon Dark Magic With the 1,421-Piece LEGO Marvel Doctor Doom Collectors’ Edition",
+      "url": "https://hypebeast.com/2026/12/summon-dark-magic-with-the-1421-piece-lego-marvel-doctor-doom-collectors-edition",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T08:56:15.000Z",
+      "summary": "Summary\nThe 15-inch Doctor Doom figure arrives as an 18+ build.It includes 1,421 pieces, a fabric cape and hood, and swappable arm poses.Pre-order opens now ahead of March 1, 2027 release.\nLEGO is expanding its Sets for Adults lineup, officially pulling the cover off its latest Marvel centerpiece: t",
+      "hotness": 10
+    },
+    {
+      "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
+      "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Politics",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-11T08:48:47.000Z",
+      "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises.",
+      "hotness": 10
+    },
+    {
+      "title": "特稿丨从中国入世25年看全球经贸的“中国动能” - 中国一带一路网",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKV2NxdG9xOUdHNzh1enJmV1JuSEtxdFJQbmNFUWU3LTVfTHctN051TXp4MGwyUldROVlTd2pQbHFPRVY1N2dTSXdYSE5aNTVSSnZFcTBHcw?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T08:47:36.000Z",
+      "summary": "特稿丨从中国入世25年看全球经贸的“中国动能”  中国一带一路网\n【中国网评】入世25年，中国如何从融入世界走向共建规则？_观点中国  中国网\n李成钢：我们想买，他们不卖  新浪财经_金融信息服务商\n从开放市场、融入世界到赋能全球  人民日报\n中国新发展为世界提供新机遇！“入世”25周年我国交出亮眼成绩单  光明网",
+      "hotness": 10
+    },
+    {
+      "title": "解读中央经济工作会议|东方证券黄汝南：“稳”将贯穿全年 体现五大亮点 - 央广财经",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRlVLU3NDbm5tQTBKWDZ2QnFURUhzWnl5Qmhfcm1pZDhuOThVUkZ2bXA5Rjd5QVhoR1I3MDdaRFpna0tGQ01VZG5oNVJZLXF6Q09JendTX3dMYmtvRVhZT0pRWjZ4QVJqUjhweDdlbw?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T08:46:38.000Z",
+      "summary": "解读中央经济工作会议|东方证券黄汝南：“稳”将贯穿全年 体现五大亮点  央广财经\n中央经济工作会议在北京举行习近平发表重要讲话  中国共产党员网\n“国补”，明年继续！  ThePaper.cn\n指望全球“暂停”，不如稳稳前行：中国如何稳握科技革命主动权｜中央经济工作会议系列解读  中国日报网\n中央决定：明年适当提高养老金  观察者网",
+      "hotness": 10
+    },
+    {
+      "title": "从《我爱我家》到《爱情公寓》，律师解读AI续写经典剧集的法律边界 - 华龙网",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14cVpvZTBIN0hhYW1WQkVOb3dBYzJ6ZVR1bHlfa0tTMW81aXpyN1o5Tlp3R3dManZzZXVsbmhXNVhUOVRjaDl2WTVfVlBOMmFSNmN1OXdhSjAzMldxYVY3S2F6bTdENURjZWs4?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T08:45:46.000Z",
+      "summary": "从《我爱我家》到《爱情公寓》，律师解读AI续写经典剧集的法律边界  华龙网在Google 新闻上查看更多头条新闻和观点",
+      "hotness": 10
+    },
+    {
+      "title": "Dunk and Egg Face a Drought in the Teaser Trailer for 'A Knight of the Seven Kingdoms' Season 2",
+      "url": "https://hypebeast.com/2026/12/hbo-max-dunk-egg-a-knight-of-the-seven-kingdoms-season-2-teaser-trailer-release-info",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T08:41:31.000Z",
+      "summary": "Summary\nHBO has released the first trailer for Season 2 of 'A Knight of the Seven Kingdoms', starring Peter Claffey and Dexter Sol AnsellAdapting George R. R. Martin’s novella 'The Sworn Sword', the new installment adds Lucy Boynton, Babou Ceesay, and Peter Mullan to the castFollowing an Emmy-nomina",
+      "hotness": 10
+    },
+    {
+      "title": "A$AP Rocky Makes the Black Cat Lucky With the PUMA Straycat",
+      "url": "https://hypebeast.com/2026/12/asap-rocky-puma-straycat-drop-2-406724-03-release-info",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T08:30:50.000Z",
+      "summary": "Name: A$AP Rocky x PUMA StraycatColorway: TBCSKU: 406724-03MSRP: $150 USDRelease Date: Available nowWhere to Buy: PUMAA$AP Rocky and PUMA have released the second drop of the Straycat, putting the trail-ready silhouette in all black and adding tougher technical upgrades. The colorway plays on the id",
+      "hotness": 10
+    },
+    {
+      "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection",
+      "url": "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T08:30:14.000Z",
+      "summary": "Summary\nColumbia and Star Wars debut a rugged, screen-accurate outerwear capsule.Technical pieces celebrate the Andor series and Rogue One’s 10th anniversary.Items range from $45 to $600 USD and release December 16.\nColumbia is diving back into the Star Wars archives for its latest technical outerwe",
       "hotness": 10
     },
     {
@@ -350,58 +1043,58 @@
       "hotness": 10
     },
     {
-      "title": "日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56bHdpUTRUODk3aThMU3l5LWVOdHZmZ1lFQ3A0YjlhVGxvRy1EUUxJN0NyeEhHS0JVR3VMT0hLOEZhOVQwbkRUSDlyV2xESjFYbHJoNTM0MmJRdE9uSXZTNU5SSlV4XzlKclJB?oc=5",
+      "title": "\"Doom Demands Your Silence\": The Russo Brothers Plead With Fans Not to Spoil 'Avengers: Doomsday'",
+      "url": "https://hypebeast.com/2026/12/doom-demands-your-silence-the-russo-brothers-plead-with-fans-not-to-spoil-avengers-doomsday",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T08:26:51.000Z",
+      "summary": "Summary\nDirectors Joe and Anthony Russo have shared an open letter on Instagram urging audiences not to spoil 'Avengers: Doomsday' ahead of its theatrical debutCalling back to their 'Avengers: Endgame' campaign from seven years ago, the filmmakers describe the upcoming entry as a beginning packed wi",
+      "hotness": 10
+    },
+    {
+      "title": "INVINCIBLE Roughs Up the Vans LX Authentic for \"Crash Work\"",
+      "url": "https://hypebeast.com/2026/12/invincible-vans-lx-authentic-crash-work-release-info",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T08:20:53.000Z",
+      "summary": "Name: INVINCIBLE x Vans LX Authentic “Crash Work”Colorway: NavySKU: TBCMSRP: TBCRelease Date: December 19Where to Buy: INVINCIBLE, VansINVINCIBLE and Vans have reunited for their third collaboration, reworking the LX Authentic from the Vans Premium line into a workwear-inspired pair called \"Crash Wo",
+      "hotness": 10
+    },
+    {
+      "title": "You Can Now Wrap Your Gifts in Real McDonald's McMuffin Wrappers",
+      "url": "https://hypebeast.com/2026/12/mcdonalds-mcmuffin-wrapping-paper-release-info",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-11T08:20:47.000Z",
+      "summary": "Summary\nMcDonald's is turning its breakfast sandwich wrappers into holiday gift wrap with McMuffin wrapping paperEach pack holds 20 genuine McMuffin sheets meant for small presents and gift bag fillerThe drop plays on the internet's fascination with neatly folded McDonald's sandwiches\nMcDonald's is ",
+      "hotness": 10
+    },
+    {
+      "title": "美军海马斯亮相越南防务展 时空错位感强烈 - 中华军事",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qSGt0dWtPR0hZcGNMbmoteVJuNFJqb2Vldk1aRm16cjFpdzVKTkFDRUxPSnUyS2JlYVFnajk0RmRBSk5PSDBOLURDOHJSVjJQcS1kVno5bDZlN0kxd1Jjb0RXbzdUNlF1ZmlBSDEyZno?oc=5",
       "source": "Google News 中文",
       "sourceIcon": "🇨🇳",
       "lang": "zh",
       "category": "中国",
-      "publishTime": "2026-12-11T08:23:08.000Z",
-      "summary": "日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实  联合早报在Google 新闻上查看更多头条新闻和观点",
+      "publishTime": "2026-12-11T08:16:13.000Z",
+      "summary": "美军海马斯亮相越南防务展 时空错位感强烈  中华军事\n12月10号～13号，越南在河内举办2026国际防务展，大量“先进”武器亮相  风闻\n越南防务展亮出黑色半潜艇，这类低轮廓半潜小艇，才是隐蔽威胁  腾讯新闻\n一名特种部队中校装扮成圣乔治，在国防展览会上引起轰动。  Vietnam.vn\n越南奉行和平、友好、合作、发展的对外路线  VOV World",
       "hotness": 10
     },
     {
-      "title": "Stock futures fall as AI funding fears ripple through global markets: Live updates - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-11T08:20:50.000Z",
-      "summary": "Stock futures fall as AI funding fears ripple through global markets: Live updates  CNBC\nDow tumbles almost 1,600 points as rate hike reality collides with AI worries  CNN\nStocks slide on AI financing worries, boosting US bonds  Reuters\nHow the Fed just crushed the stock market  Yahoo Finance\nHere’s",
-      "hotness": 10
-    },
-    {
-      "title": "新华视点丨23项食品安全新国标发布 餐桌将有哪些新变化 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aOU5RbGxMMmgxYkp5dEMzRWNYRlJ6cEFkb19hQWhtSDBEZnczN19lbW5TcGhOcTBhU3BJU0xud2RkWklHUkdiSWpOLXpiSU9xYlRNLWFySXA3anFMVjRYQ0RuSWJ1RXZLTTFQbXlIVGRJV2RTOVFV?oc=5",
+      "title": "珠海航展：“远洋多面手”黄山舰来啦！ - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xQ040RHdUaE5OU0pZQVNtODJOQnNVZWhrVTFVUm9rcWNNWHRobTFoWTg3a052eVNQdWNfVWQyaHd2TnVsbmRNc2RhRlB1WFVqaGZRd2s4N3ZBbVEtWnR1WVlzMlBGRngwVWRDRlBkWXh1TzRlcjJVc3NPWC1Oakk?oc=5",
       "source": "Google News 中文",
       "sourceIcon": "🇨🇳",
       "lang": "zh",
       "category": "中国",
-      "publishTime": "2026-12-11T08:18:18.000Z",
-      "summary": "新华视点丨23项食品安全新国标发布 餐桌将有哪些新变化  新华网\n市场上的调制乳产品都有哪些？如何合理选择？  凤凰网\n关系肉、盐、奶等，23项食品安全新国标“亮相”  ThePaper.cn\n新一批23项食品安全国标发布 专家提醒：真菌毒素耐高温，霉变食物“削掉再吃”不靠谱  Sohu\n食用盐有了新国标！坚决杜绝非食用盐原料流入生产链条  QQ News",
-      "hotness": 10
-    },
-    {
-      "title": "UK economy stalls in October but overall growth robust",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Politics",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-11T08:12:50.000Z",
-      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-      "hotness": 10
-    },
-    {
-      "title": "SOL price on Dec 11, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN212NEVNc2t6LXBBSUZjS2xIN0R0UVdmZHNPd3lwYkJ6dUF3R1BNRVhRamJtTHRuQlFLN3RYN1A4VUw1RVkwcVk2eEJURlpVNVNBTkpvSEJfTFdPSkRacVVKUEU5UzAxLWhIaFRfZ3BqU1pUc1pOY0w1dU5GZzk1ZGJPSzJldXhlektxWDBFZlBrUl94Yi1WcENuMWNHalliNmJLaU1HZmtiZDlMYmc?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-11T08:04:08.000Z",
-      "summary": "SOL price on Dec 11, 2026 at 4am EST Crypto Prediction Market  Robinhood",
+      "publishTime": "2026-12-11T08:02:00.000Z",
+      "summary": "珠海航展：“远洋多面手”黄山舰来啦！  中国新闻网\n专家解析三艘军舰参加中国航展：展示远海作战体系  中国青年网\n中国反舰弹道导弹演示打击全过程，单发即可摧毁大型战舰  凤凰网\n原珠海舰166舰舰员登上183新珠海舰激动吟诗：“今日长缨在手，何日缚住苍龙！”  Sohu\n舰之大 一个屏幕装不下  中华网",
       "hotness": 10
     },
     {
@@ -434,7 +1127,18 @@
       "lang": "zh",
       "category": "中国",
       "publishTime": "2026-12-11T07:54:30.000Z",
-      "summary": "外交部介绍习近平主席出席二十国集团领导人峰会安排  新华网\n习近平将出席G20峰会，中方希望传递什么信息？外交部回应  ThePaper.cn\nG20峰会重回美国 中国方案备受期待  中国青年网\n学习新语｜习近平主席妙论G20合作  Sohu\n习近平将赴美国出席二十国集团领导人峰会  昆明信息港",
+      "summary": "外交部介绍习近平主席出席二十国集团领导人峰会安排  新华网\n习近平将赴美国出席二十国集团领导人峰会  北京市人民政府门户网站\n学习新语丨习近平主席妙论G20合作  新华网\n一图世界｜G20@迈阿密：要划的重点都在这里  ThePaper.cn\n界面晚报 | 外交部介绍中方将出席G20峰会情况；六大首席解读中央经济工作会议  Jiemian.com",
+      "hotness": 10
+    },
+    {
+      "title": "Quantum Blockchain Technologies Secures €30,000 Director Loan Following Further Delay in Forcrowd Disposal Payment - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX013NVhVZmFNWEpKWG5JanBxU0lpZDB5VkVTZEw1VFN0V2NoTFdEU0F4TElEWElJUzV1T3REb3c0MHpLVlJvdGZpT0NZLXdiNHlLX3pheTFjcW40WlRTRmJTVE5naVY5czljOEFTeWNSRldIMjA0VTFrcGJJb3hnekdyRXM1Y0x3OHMyY0ZWWnRpQ3JqelE?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-11T07:54:16.000Z",
+      "summary": "Quantum Blockchain Technologies Secures €30,000 Director Loan Following Further Delay in Forcrowd Disposal Payment  Yahoo Finance UK",
       "hotness": 10
     },
     {
@@ -446,6 +1150,17 @@
       "category": "国际",
       "publishTime": "2026-12-11T07:54:00.000Z",
       "summary": "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search.",
+      "hotness": 10
+    },
+    {
+      "title": "中美举行第20次国防部工作会晤 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52RlpHVVc5QmhLU0Z3S194TXJ5ZDNmWmFDZ1YzVHRsRkNEZFBYTlc3SHFwZjhYdjNNX0dyZ2JkV1B6bHhKM3JIZFJvMk9xSVEySks4cUdnaGJ4QQ?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T07:46:00.000Z",
+      "summary": "中美举行第20次国防部工作会晤  上观新闻在Google 新闻上查看更多头条新闻和观点",
       "hotness": 10
     },
     {
@@ -471,25 +1186,25 @@
       "hotness": 10
     },
     {
-      "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
-      "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 中文",
-      "sourceIcon": "🇬🇧",
+      "title": "沪指跌0.65%，创指跌0.96%：家电、零售板块走强，两市成交1.7万亿元 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YemJXeHA0Sm5uYWdCNkY0VHRkTXlWNEtETlo1ejh1OVhoanpDQmpaM3FVM1djUWlvZDJGSzdaMXl3LU5UYmtwMnlHNUNNd3dFN3Nmai12S1ZlLTV6Y1ZiMw?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
       "lang": "zh",
-      "category": "国际",
-      "publishTime": "2026-12-11T07:30:32.000Z",
-      "summary": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。",
+      "category": "中国",
+      "publishTime": "2026-12-11T07:28:00.000Z",
+      "summary": "沪指跌0.65%，创指跌0.96%：家电、零售板块走强，两市成交1.7万亿元  ThePaper.cn\n收评：创业板指跌近1% 大消费板块集体爆发  新浪财经_金融信息服务商\nA股三大指数开盘集体下跌，深成指、创业板指跌超2%  凤凰网\n三大股指集体下挫，沪指半日下跌1.02%  同花顺\n大资金，盘中连续出手！今天的A股，“该弱不弱”  每日经济新闻",
       "hotness": 10
     },
     {
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-11T07:26:54.000Z",
-      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+      "title": "国内商品期市日间盘收盘多数收跌 集运指数(欧线)涨超5% - 中证网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53aWtIdElmX2Q5MGVEN19nenA4TWQteDlhc1Z6czhpTnVwY2NnbE9sTTl5ekNkeHNGODU1VjhDNUxiUlhZWnI0d1NGWUR5bVZOX3FKX2dSNkJJTzlEZTB1dVVIYjlZMFBMdEQ5RGJQTHBiaXk4QWhwRHdn?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T07:25:00.000Z",
+      "summary": "国内商品期市日间盘收盘多数收跌 集运指数(欧线)涨超5%  中证网\n期货收评：金银油齐跌！沪银跌超6% 欧线集运涨超5%  同花顺财经\n【今日盘面线索·12月10日复盘】马棕减产周期预期与低位资金进场支撑盘面，棕榈油期货大幅上涨  金十数据\n【早盘直通车】行情回顾及操作建议2026/12/9  Sohu\n午后，强势拉升！现货市场罕见一幕！  证券时报网",
       "hotness": 10
     },
     {
@@ -504,25 +1219,25 @@
       "hotness": 10
     },
     {
-      "title": "15:02:03【收评：创业板指低开回升跌0.96% 食品饮料、零售等大消费板块走强】 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wWTVNYzJYbzlIOGhlbmlOTlBfblRwcy01WndEd2tmNExpWHRnRDFpQXdjS3RmbXVISHJXSm1zMkZvLUJiMjN1SQ?oc=5",
+      "title": "吴克群笑纳“广西黄毛”称呼：被当家人感觉很暖 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2c1MWh1OE1zOU5mVDUwSHpyNjQ2OUlTMTFhQTAtUHFjTTFxWUYtRHBHRlpKcThFeGJEZ3BHQ3BUVzR3ZVRzd1RyeFpNQUpqVUhsbTlIdEtsYVJkWXU3X2ZQWDE4WHo4a0E3SS02VHpyN2szYUg1eVFIdDBXZm1hVA?oc=5",
       "source": "Google News 中文",
       "sourceIcon": "🇨🇳",
       "lang": "zh",
       "category": "中国",
-      "publishTime": "2026-12-11T07:02:03.000Z",
-      "summary": "15:02:03【收评：创业板指低开回升跌0.96% 食品饮料、零售等大消费板块走强】  财联社\n收评：创业板指跌近1% 大消费板块集体爆发  新浪财经_金融信息服务商\n大幅放量，资金入场  凤凰网财经\n沪指跌0.65%，创指跌0.96%：家电、零售板块走强，两市成交1.7万亿元  ThePaper.cn\n三大股指集体下挫，沪指半日下跌1.02%  同花顺",
+      "publishTime": "2026-12-11T07:09:28.000Z",
+      "summary": "吴克群笑纳“广西黄毛”称呼：被当家人感觉很暖  新浪网\n出席中国文联大会或被罚 吴克群：罚再多都愿意  联合早报\n吴克群明道在文代会同框 争气的转型之路  中华网\n国台办：欢迎更多台湾文艺工作者、作家加入大陆文艺社团  Sohu\n台湾歌手吴克群：贵阳的爷爷奶奶一直在呼唤我！我们想创造卖菜的“复联”  中国新闻网",
       "hotness": 10
     },
     {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
-      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security - AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
       "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-11T07:02:01.000Z",
-      "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+      "category": "经济",
+      "publishTime": "2026-12-11T07:02:00.000Z",
+      "summary": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security  AP News\nCriminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems  CNN\nState Unemployment Benefits Systems Are Hit in Cyberattack  The New York Times\nMultiple",
       "hotness": 10
     },
     {
@@ -559,17 +1274,6 @@
       "hotness": 10
     },
     {
-      "title": "中央经济工作会议在北京举行 习近平发表重要讲话 - 黑龙江省文化和旅游厅",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MUVRRGxrYUQ1ZWJmQU8wYmRCUUtNV3lNZFp0V2RxNVBTVjBWQmdoV3Y3UEUtOWFyNlBBNGpNa0FKV3JSb0ZrbVQxTDZNZXVZVDlzd0Rod1pka1VfeXhudzdmUDBzWExqdl9Sbg?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T06:47:49.000Z",
-      "summary": "中央经济工作会议在北京举行 习近平发表重要讲话  黑龙江省文化和旅游厅\n中央经济工作会议在北京举行习近平发表重要讲话  中国共产党员网\n中央决定明年继续提高养老金  ThePaper.cn\n重磅信号！金融嵌入科技产业循环，产业升级的“换挡时刻”  新浪财经\n就业政策从民生保障的“兜底项”前移为宏观增长内生变量｜中央经济工作会议解读  Jiemian.com",
-      "hotness": 10
-    },
-    {
       "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
       "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
       "source": "The Guardian",
@@ -581,14 +1285,14 @@
       "hotness": 10
     },
     {
-      "title": "习近平《坚定信心，勇毅前行共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版 - 人民网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rUDBNTUdRbFdDZ3NSMWNzR3FROG5EczB5VTlMQmFTY01RbnVwWXdRenJsdE5IZ0ZLR3pueVN0U1ZPN1VsVHNCcVVBcjZDc1Y4QkRJdTZ1NHZia1lwd0RuQnl0eVp5MmpZTDhLRmVVRQ?oc=5",
+      "title": "日本将召开修订安保三文件专家会议 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc3JveGNTZEp3N09zZGg3MGNZeEtlU3F3ZWdaTTlqdEJGNm82YWswRS1BSjJ6UEl3cVhmTkc3VDMxTkVXcmRyNlhOZGpzT3ZxRXBnaHJxYm84XzREUTdwejRpUQ?oc=5",
       "source": "Google News 中文",
       "sourceIcon": "🇨🇳",
       "lang": "zh",
       "category": "中国",
-      "publishTime": "2026-12-11T06:44:00.000Z",
-      "summary": "习近平《坚定信心，勇毅前行共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版  人民网\n习近平《坚定信心，勇毅前行 共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版  中国新闻网",
+      "publishTime": "2026-12-11T06:43:24.000Z",
+      "summary": "日本将召开修订安保三文件专家会议  东方财富网\n视频丨日政府被曝企图绕开国会 强行修订“安保三文件”  光明网\n一边喊废核，一边开核门，日本真敢  风闻\n新浪网·  新浪网\n闪评｜突破“无核三原则” 日本将付出代价！  昆明信息港",
       "hotness": 10
     },
     {
@@ -625,14 +1329,14 @@
       "hotness": 10
     },
     {
-      "title": "西藏林芝市墨脱县发生4.4级地震 震源深度10千米 - 新蓝网",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rTHNJblhld0Zva2VXNmlsUEd5eEpucER6Vk9SQS1iaFRLeWN2cG5DSFlwci1pWmZHOGtIeEYzUS10c1ZnRUdBdlRQclUzRkE?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T06:35:00.000Z",
-      "summary": "西藏林芝市墨脱县发生4.4级地震 震源深度10千米  新蓝网\n美国众议院通过政府临时拨款法案  新浪新闻_手机新浪网\n政府停摆迫在眉睫之时，美国参议院将审议众议院提出的拨款法案  美国之音\n国会卡壳，特朗普重返白宫后的第四次政府停摆在即？  凤凰网\n特朗普威胁撤军，北约秘书长：我仍完全信任美国政府  观察者网",
+      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-11T06:33:35.000Z",
+      "summary": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment  Al Jazeera\nAnthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders  Reuters\nUpdating the alignment and AI R&D risk assessments from our August Risk Report  Anthropic\nDario Amodei: AI is \"more complex and u",
       "hotness": 10
     },
     {
@@ -647,14 +1351,14 @@
       "hotness": 10
     },
     {
-      "title": "乌克兰央行行长向泽连斯基递交辞呈 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMV19mQXc5QzRzZ3hVbDFtekMzUExwVlc2cGtGRlJGbzRUcGgzVDBJdjRsVUFDaGVnZG9MbUpYUFVRRnZYR0oyTE9lTWZRU1RJelgzZ3FjZ1FNRi1LcDFQb2otVGVoV1VC?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T06:29:25.000Z",
-      "summary": "乌克兰央行行长向泽连斯基递交辞呈  中国新闻网\n与泽连斯基闹分歧 乌克兰央行行长辞职  Newswav\n乌克兰央行行长皮什内辞职，称机构间信任破裂 提供者 Investing.com  英为财情 Investing.com\n乌克兰央行行长辞职。据称他与泽连斯基存在分歧/“在缺乏必要合作水平的情况下，我认为退出是我的责任”  Informat.ro\n与泽连斯基意见不合 乌克兰央行行长宣布辞职  诗华日报",
+      "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVk1TUtPaEFEcmY0NklsS1BHOTQ2Qkl3ZHVQM3VBMXM2T3NzcDFFR2FoRHhkbVhQV0R4RktMNmM2X0RhMmpua0VEMnRDVjk4T1dqQXRfZnF0N3RzNHNkeFNkTFJITV84eGhSb01SeVd1MnBKR0tscmRKMDJYaUtBbkF3?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-11T06:29:28.000Z",
+      "summary": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government  The New York Times\nAustralia says cyber threats 'accelerated' by AI after major hacks  Tech Xplore\nAustralia PM to meet AI CEOs as cyberattack surge threatens economy  Reuters\nRevealed: Woolworths cyber-attack far greate",
       "hotness": 10
     },
     {
@@ -680,14 +1384,14 @@
       "hotness": 10
     },
     {
-      "title": "尼坦雅胡下台 伊朗最高安全官员表乐见 - SWI swissinfo.ch",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOR2dTaTFkNmZ1bmhJYUNBWFZFTC1SY0lCVmVBakdQX3lEVmxFVFVDQUpUaVBQSUFseTU2TVFBVjliQ0xzV255TVBOYjZDSldYN3BPQjlQdEpmTm12NTZVRDV0ZGJHdnBLR3NaZDZKUVFOeF9mM0M3ZHkwUkczRkRSMlQtU2o1NFB3R3puRkt2WUh5Zmx1MVJzMWl6WXlWa2JYWVNkS2ExSlc3QzI4WHc2VFc0dEFmQnFtVG5ZaDd0T3Z0NFVtNVFKWUNETlhrU2VJMkVfaWpxWElISFEtWWczZ0psSWs1Y1FXLUN5cU10QzU5OGY4cFEtVGxQYUhHMjd5SFdvaGRTcTlZUDNkQ1QxRllqMmxkSkpaOU5WWnNhcEtRWlpSRVNF?oc=5",
+      "title": "港澳青年参观中国航展：激励自身为国家科技创新贡献力量 - 新导报",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXB6ckloZGVpbmRLaVNJMS1ldWFHNjBoRVlXTVVZSlljVnFsU21DVkplYXRZa2JDT0RYc0NqcktsYm0yUjJuaExrQUk4WlU5ejNqQnl3UnBmeU14aXczT2ZKOVNMSUhHZ1VSMjVobXBfX3VadGN3cExtZTdEVE9tcC1pUQ?oc=5",
       "source": "Google News 中文",
       "sourceIcon": "🇨🇳",
       "lang": "zh",
       "category": "中国",
-      "publishTime": "2026-12-11T06:20:06.000Z",
-      "summary": "尼坦雅胡下台 伊朗最高安全官员表乐见  SWI swissinfo.ch\n观天下·人物丨艾森科特：以色列又一位“将军总理”--国际  人民网\n以色列新一届政府宣誓就职，中方表示祝贺  ThePaper.cn\n刘燕婷：以色列新内阁，究竟能在“大局为重”的口号下坚持多久？  观察者网\n以色列新总理的小儿子、一个侄子和一个外甥均在战时阵亡  新浪财经_金融信息服务商",
+      "publishTime": "2026-12-11T06:22:28.000Z",
+      "summary": "港澳青年参观中国航展：激励自身为国家科技创新贡献力量  新导报\n梦之蓝展厅亮相第十六届中国航展  新华网\n各国来中国航展买什么  中国日报网\n两岸圆桌派｜中式军工美学崛起，我们的飞机越来越好看  观察者网\n珠海航展迎来高光时刻，俄乌军官进场，美军将领钻了运-20B货舱  凤凰网",
       "hotness": 10
     },
     {
@@ -746,28 +1450,6 @@
       "hotness": 10
     },
     {
-      "title": "UNDERCOVER Releases Special Items Featuring Artwork by Cindy Sherman",
-      "url": "https://hypebeast.com/2026/12/undercover-cindy-sherman-special-md-dsmg-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T06:12:01.000Z",
-      "summary": "UNDERCOVER is set to launch a special collection featuring artwork by American artist Cindy Sherman.This latest lineup incorporates rare artwork Sherman created for COMME des GARÇONS's Fall/Winter 1993 and Spring/Summer 1994 direct mail pieces, adapting these past works into UNDERCOVER products. Som",
-      "hotness": 10
-    },
-    {
-      "title": "13 Years Later, 'BioShock Memento Mori' Brings Players Back to Something New",
-      "url": "https://hypebeast.com/2026/12/2k-bioshock-memento-mori-game-announcement-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T06:11:44.000Z",
-      "summary": "Summary\n2K has revealed 'BioShock Memento Mori,' the next mainline entry in the seriesThe story-driven first-person action game is in development at Lightkeeper, the studio formerly known as Cloud ChamberIt will arrive after a ground-up remake of the original 'BioShock,' which launches in early 2028",
-      "hotness": 10
-    },
-    {
       "title": "紐約地鐵有多少罪案？",
       "url": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
       "source": "BBC 中文",
@@ -776,6 +1458,17 @@
       "category": "国际",
       "publishTime": "2026-12-11T06:09:00.000Z",
       "summary": "中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。資料顯示，當地公共交通系統內的謀殺案同比增加了一倍多，今年截止目前共有10宗。",
+      "hotness": 10
+    },
+    {
+      "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDhhTGhOcS1oWG9DMHVsWmwwNm5jSHR3eWo5eThNUnBBRExnNE1kd2pEUDJ2ZmRwako2R21Kd0JqR21BNVNiNEQ5MmlDOXJiUHVXclBKclJYYTE3c0ZOQ3NjM1NSdXFwejlkbU5ucEt2bktJXzhfUVlENEUtVWhWd3lrNDZtOHlmZEtZSHp2Z0J5dXhvaktVQm91VjNoaUlUMkpGeUl6LTFBMks1ZjV5VFYwN2hUeEg4cWtmVFE1WWZDNGZuTmxYc0JFcw?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-11T06:07:02.000Z",
+      "summary": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?  The Motley Fool\nNvidia’s Stock Erases Gains Since Jensen Huang’s Return  The New York Times\nNvidia Stock Has Erased Its Huang Bump. What Could Spark a Rebound.  Barron's\nNvidia Set to Erase $952 Billion Jump",
       "hotness": 10
     },
     {
@@ -798,28 +1491,6 @@
       "category": "国际",
       "publishTime": "2026-12-11T06:05:18.000Z",
       "summary": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case\n\nListen to the podcast Alan Jones on Trial\n\nSign up for Guardian Australia’s free weekly media newsletter here\n\nA judge has been urged to find Alan Jones not guilty of indecently assaulting five m",
-      "hotness": 10
-    },
-    {
-      "title": "Villa Haw Par's 'House of Design' Exhibition Turns the Tiger Balm Mansion Into a Lived-In Home",
-      "url": "https://hypebeast.com/2026/12/villa-haw-par-house-of-design-a-house-of-many-worlds-exhibition-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T06:03:15.000Z",
-      "summary": "Summary\nVilla Haw Par launches as Hong Kong's first Cultural Villa with its inaugural exhibition, 'House of Design – A House of Many Worlds'Designers and family houses from Paris, Hong Kong and Shanghai furnish the 1935 mansion, alongside ceramics made in JingdezhenThe show follows the course of a d",
-      "hotness": 10
-    },
-    {
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-11T06:03:06.000Z",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
       "hotness": 10
     },
     {
@@ -856,28 +1527,6 @@
       "hotness": 10
     },
     {
-      "title": "从《我爱我家》到《爱情公寓》，律师解读AI续写经典剧集的法律边界 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15YVV0TktCd0xoaHV0T3JMeEttZGttaGY2X05LQmR1RURTWkxacWNvWGNRZ1lzQUNZcW9YQ0k2WTJkYUVSc1h1eDhnaVFQdHl1ckl5ZkNta0VZRk9yam9wdFZOeU9WVTU5d3c?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T05:55:59.000Z",
-      "summary": "从《我爱我家》到《爱情公寓》，律师解读AI续写经典剧集的法律边界  中国新闻网\nAI续写《我爱我家》视频走红  新浪财经_金融信息服务商\n博主用AI续写《爱情公寓》关谷悠悠婚礼 引发怀旧热潮  中华网\nAI续写的《爱情公寓》和《我爱我家》，为何能引起全网刷屏  Sohu\n为什么出圈的AI续写，偏偏都是情景喜剧  www.cm3721.com",
-      "hotness": 10
-    },
-    {
-      "title": "Legolas Is Getting His Own Game From 'Tomb Raider' Developer Crystal Dynamics",
-      "url": "https://hypebeast.com/2026/12/crystal-dynamics-the-lord-of-the-rings-legolas-game-announcement-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T05:53:37.000Z",
-      "summary": "Summary\nCrystal Dynamics is developing 'The Lord of the Rings: Legolas,' a new game centered on the elven archer from MirkwoodThe project was revealed with a short teaser at The Game Awards 2026, with no further details sharedIt joins a long line of Middle-earth games, from 'The Battle for Middle-ea",
-      "hotness": 10
-    },
-    {
       "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
       "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
       "source": "CoinDesk",
@@ -886,6 +1535,17 @@
       "category": "Web3",
       "publishTime": "2026-12-11T05:50:37.000Z",
       "summary": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%.",
+      "hotness": 10
+    },
+    {
+      "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion - Axios",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-11T05:41:45.000Z",
+      "summary": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion  Axios\nNvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee  Yahoo Finance\nRep. Raja Krishnamoorthi on Jensen Huang's third appearance before Congress  NPR\n‘A counterintelligence catastrophe",
       "hotness": 10
     },
     {
@@ -900,28 +1560,6 @@
       "hotness": 10
     },
     {
-      "title": "特朗普将美股大跌归咎于加息，美联储2027年将加息几次？ - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91QUFQaF90ODN1OUJyXzBMQUFqeW9ST0otZHdtbF9kb2Z5RmNRTTVvTjFHTFdWaHdLZmhickZHSFVVM2c2aXZZM09wYTVyM1hmdW0wYXdvc2tiZGxLQTZMNA?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T05:34:31.000Z",
-      "summary": "特朗普将美股大跌归咎于加息，美联储2027年将加息几次？  ThePaper.cn\n美联储正在扼杀美国经济？  凤凰网\n闪评 | 美国通胀顽疾难解 加息代价谁来承担？  中国网\n美联储加息25个基点 点阵图2027年中值升至4.6%  同花顺\n美联储明年1月加息25个基点的概率为71.2%  新浪网",
-      "hotness": 10
-    },
-    {
-      "title": "河南省发布暴雪黄色预警 - 每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1seXFBajdzXzk2dXFJalBjRHp1eGdqZmx1bGVZM2dnMkJvdlFRM3JpVHNtdjVyUGtsZ0ZqLWN4TXhnaUs4bF96ZUdvQkZ0QS1JVFdhQ085OU1IRkJvRW84WVRlNWxrZw?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T05:34:00.000Z",
-      "summary": "河南省发布暴雪黄色预警  每日经济新闻\n河南这次雪能下大吗？新一轮大雪、暴雪明起到河南！后面还有两轮  新浪网\n中央气象台：12日至15日，山东部分地区有大到暴雪  凤凰网山东\n周末起中东部大范围雨雪冰冻来袭 南北方多地冷上加冷  光明网\n两股冷空气接踵而来 降温有多强？  中国青年网",
-      "hotness": 10
-    },
-    {
       "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
       "url": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
       "source": "CoinDesk",
@@ -930,28 +1568,6 @@
       "category": "Web3",
       "publishTime": "2026-12-11T05:31:40.000Z",
       "summary": "The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7.",
-      "hotness": 10
-    },
-    {
-      "title": "India news: Sikh protests mark Modi's visit to Canada",
-      "url": "https://www.dw.com/en/india-news-sikh-protests-mark-modi-s-visit-to-canada/live-80196014?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "sourceIcon": "🇩🇪",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-11T05:24:00.000Z",
-      "summary": "Indian Prime Minister Narendra Modi is set to discuss a proposed free trade agreement with Canadian counterpart Mark Carney, as the two countries seek to repair strained relations. DW has more.",
-      "hotness": 10
-    },
-    {
-      "title": "特朗普将纽约股市大跌归咎于美联储，痛批其“十分愚蠢” - 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9faFhCM2RleXlJM0d3MjM0M1BodHRGZ1ZOMmNMeXV6U2ZzUEcyS0h5RVY0NUNlSG1iVkFmcGh5ejg3OF9XOS1vTmFzZTE0MVpQekxITllFeWFQQQ?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T05:12:00.000Z",
-      "summary": "特朗普将纽约股市大跌归咎于美联储，痛批其“十分愚蠢”  上观新闻\n全球股市为何全线溃退？三大利空是关键“幕后黑手”！  财联社\n美股收盘：AI“鬼故事”拖累纳指跌超3%，特朗普怒斥美联储  凤凰网\n帮主解盘｜道指暴跌近1600点：AI信仰裂缝加高利率二次定价  新浪财经_金融信息服务商\n一夜大变脸！美股全线急跌 市场逼宫美联储  中华网",
       "hotness": 10
     },
     {
@@ -977,14 +1593,14 @@
       "hotness": 10
     },
     {
-      "title": "Justice's 'Grand Theft Auto VI: Original Score' Arrives in Full Featuring Collabs With The Weeknd and Djo",
-      "url": "https://hypebeast.com/2026/12/justice-grand-theft-auto-vi-original-score-album-stream-djo-the-weekend-new-collaboration",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T05:00:57.000Z",
-      "summary": "Summary\nJustice has released 'Grand Theft Auto VI: Original Score' via Because Music, Ed Banger and Rockstar GamesThe Weeknd features on new single \"My Only Vice,\" while Djo joins the duo on the synthwave track \"The Night's Coming\"The Weeknd debuted \"My Only Vice\" live at The Game Awards 2026 before",
+      "title": "崇太长江隧道全隧贯通- 经济 - 中工网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MNVJIRVd1RV9jOWtDQmJhWnI4OEdBdW9rSVUyRk9YQi1LdHBUQ2pjVFo5emcxWW0zZXZmRWxtUF84U19wT2FubEtVN1ROWnZUQkJrd3FDSkJzV1U0TzN3?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-11T05:01:00.000Z",
+      "summary": "崇太长江隧道全隧贯通- 经济  中工网\n“领航号”穿越长江成功“上岸” “硬核重器”挺起中国基建脊梁  上海热线\n高铁过江不减速 崇太长江隧道今日贯通  新浪财经_金融信息服务商\n世界最大直径高铁盾构机“领航号”贯通穿越长江隧道  光明网\n这条隧道集齐五个“超能力” 一个比一个硬核！  中国青年网",
       "hotness": 10
     },
     {
@@ -996,17 +1612,6 @@
       "category": "国际",
       "publishTime": "2026-12-11T04:54:06.000Z",
       "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence\nJapan is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from cakes to partying.\nSur",
-      "hotness": 10
-    },
-    {
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-11T04:44:15.000Z",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
       "hotness": 10
     },
     {
@@ -1032,28 +1637,6 @@
       "hotness": 10
     },
     {
-      "title": "Snoh Aalegra Announces 2027 Arena Shows 'With Love, Two Evenings with Snoh Aalegra'",
-      "url": "https://hypebeast.com/2026/12/with-love-two-evenings-with-snoh-aalegra-2027-arena-shows-announcement",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T04:23:58.000Z",
-      "summary": "Summary\nSnoh Aalegra has announced 'With Love, Two Evenings with Snoh Aalegra', a pair of arena concerts set for Los Angeles and Brooklyn in May 2027Promoted by Live Nation, the shows follow her sold-out El Rey Theatre performance and celebrate her first full-length album in five years, 'Legendary L",
-      "hotness": 10
-    },
-    {
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-11T04:22:31.000Z",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-      "hotness": 10
-    },
-    {
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -1062,17 +1645,6 @@
       "category": "国际",
       "publishTime": "2026-12-11T04:17:38.000Z",
       "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "hotness": 10
-    },
-    {
-      "title": "Callum Turner Plunges Into Cyberspace in New Teaser for Apple TV’s 'Neuromancer'",
-      "url": "https://hypebeast.com/2026/12/apple-tv-callum-turner-neuromancer-teaser-trailer-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T04:13:02.000Z",
-      "summary": "Summary\nApple TV has released a new teaser trailer for 'Neuromancer', its upcoming series adaptation of William Gibson’s influential 1984 cyberpunk novelStarring Callum Turner as super-hacker Case and Briana Middleton as assassin Molly, the footage showcases sleek visuals and virtual-world espionage",
       "hotness": 10
     },
     {
@@ -1098,28 +1670,6 @@
       "hotness": 10
     },
     {
-      "title": "与其更多关注贸易赤字 不如更多地关注信任赤字 - 潮新闻客户端",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1hDSmVidFZQZlYzT1lCRlZ4clNQNEs1R2hVMHZNZjZzVkpSRXlfaWE4TU83Wkg3NjRySG1xT29mdG83NlNvT3Vwblo4V3NqdGQtbkUzMHF3X0QtUnhzWnlzdmFVdlUyMG4wZ3VGdGtfV1lKMDQzNkNialk0aVBOWVpRUjljR0sxZGl4UklSOEF3QUNKbm94SnkwVk85dw?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T03:55:31.000Z",
-      "summary": "与其更多关注贸易赤字 不如更多地关注信任赤字  潮新闻客户端\n李成钢回应中国贸易顺差：“我们想买，他们不卖”  财新\n中国“入世”25周年，这些照片你还记得吗  中国日报网\n新华时评丨加入世贸组织25载，开放中国惠及世界  凤凰网\n中国入世25年 经济总量增长逾11倍  新浪财经_金融信息服务商",
-      "hotness": 10
-    },
-    {
-      "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-11T03:52:14.000Z",
-      "summary": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation\n\nGet our daily political email, free app or daily news podcast\n\nLet’s be clear: the mid-year budget won’t make a jot of difference to inflation over the next year or so.\nBut th",
-      "hotness": 10
-    },
-    {
       "title": "Anthropic warns it may be unable to stop AI from deploying itself",
       "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
@@ -1128,61 +1678,6 @@
       "category": "区块链",
       "publishTime": "2026-12-11T03:51:23.000Z",
       "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
-      "hotness": 10
-    },
-    {
-      "title": "珠海航展彰显中国军备发展新趋势 - 中国评论",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDLUY2RjE1U19XS01neTVGdXhlbERoMUJ6NEQtTzFLTFc4bDJrZExjM05kOTFqMk1rUU5LY3l3bFBHNE1JWnRhcDl3bXdUREp6UHR2a0p3X0M?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T03:44:03.000Z",
-      "summary": "珠海航展彰显中国军备发展新趋势  中国评论\n细节揭秘空警-600：航母编队的“空中大脑”  凤凰网\n旗翼科技连签两大战略伙伴，“红旗天辇”的产业化链路成形  汽车之家\n中国航展：蓝天下的和平宣言  军事频道\n中国航展 翼绘长空  光明网",
-      "hotness": 10
-    },
-    {
-      "title": "我国成功发射高分七号 02 星，将与高分七号卫星实现双星组网观测 - IT之家",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xU1ExUk1ZU1NsWFg5cDA0ck1TX3VEZXgtSE5mU2YzUUxEM3JOUm5PVXNJY291SkxmWTdxX1oxMnNVbXBOWHE3M3A2dVc?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T03:37:09.000Z",
-      "summary": "我国成功发射高分七号 02 星，将与高分七号卫星实现双星组网观测  IT之家\n刚刚，发射成功！  ThePaper.cn\n长四乙火箭成功发射高分七号02星 提升三维地理信息精度  中华网\n我国成功发射高分七号 02 星  Sohu\n一箭入轨！我国成功发射高分七号02星：中国航天再传捷报  驱动之家",
-      "hotness": 10
-    },
-    {
-      "title": "Nvidia Cuts CEO Jensen Huang's Salary to $1 USD",
-      "url": "https://hypebeast.com/2026/12/nvidia-cuts-ceo-jensen-huangs-salary-to-1-usd",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T03:35:07.000Z",
-      "summary": "Summary\nNvidia has slashed reinstated CEO Jensen Huang’s base salary to $1 USD and frozen his bonuses and equity awards through 2028 following an alleged espionage scandalNew SEC filings reveal the chip giant is investigating potential US export law violations in Taiwan and previously received a Dec",
-      "hotness": 10
-    },
-    {
-      "title": "Here's the Full List of Winners From The Game Awards 2026",
-      "url": "https://hypebeast.com/2026/12/the-game-awards-2026-full-list-winners",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T03:20:33.000Z",
-      "summary": "The Game Awards 2026 is underway tonight in Los Angeles, and Rockstar Games' GTA VI is living up to its billing as the frontrunner. The record-breaking release came in with a leading nine nominations and has already won four of them: Best Narrative, Best Score and Music, Best Audio Design and Best P",
-      "hotness": 10
-    },
-    {
-      "title": "Jensen Huang gets bipartisan criticism after testimony as lawmakers describe ‘counterintelligence catastrophe’ - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm9LVjhvWTV5WXVKNGhJVkFfd2JrZl9IanM2MTREMmxlMmVEaDloSjJ6d1VsTVRFNlBFUGxyaHJDd0tvc0U3MXlhM0xVeXZiRnBscDc1SzZXOWpNVFVFZU5BWnJXTDVlQVBicExjRU5kS0xWOVFLWU5wTlJTY00wWEY4Q0tsMUh2cG5TZnhnTU9qZU90UUxrZUdGTFNWS3VQWGdsR25XamxQQ0pGUmRtWi01VG5JYmNHaUh0SQ?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-11T03:19:00.000Z",
-      "summary": "Jensen Huang gets bipartisan criticism after testimony as lawmakers describe ‘counterintelligence catastrophe’  NBC News\n‘A counterintelligence catastrophe’: Lawmakers say Jensen Huang’s latest testimony did not allay bipartisan concerns  CNN\nLawmakers slam Nvidia CEO Jensen Huang after closed-door ",
       "hotness": 10
     },
     {
@@ -1208,17 +1703,6 @@
       "hotness": 10
     },
     {
-      "title": "Drake's OVO and the NFL Unveil Collaborative Capsule for Eight Teams",
-      "url": "https://hypebeast.com/2026/12/drake-ovo-nfl-collaborative-capsule-eight-teams-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T03:06:12.000Z",
-      "summary": "Summary\nOctober’s Very Own has unveiled a new collaborative NFL capsule celebrating eight franchises as the football season enters its final stretchThe lineup spans graphic tees, crewnecks, hoodies, jackets, puffers, and vests detailed with team-specific graphics, studs, embroidery, and the OVO owlR",
-      "hotness": 10
-    },
-    {
       "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
       "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
       "source": "The Verge",
@@ -1227,17 +1711,6 @@
       "category": "科技",
       "publishTime": "2026-12-11T02:57:18.000Z",
       "summary": "Jake Strasser read his speech from his phone. | Image: The Game Awards\t\n\nBig Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience",
-      "hotness": 10
-    },
-    {
-      "title": "Hugh Laurie Plots a Prison Escape in Official Trailer for Apple TV’s 'The Wanted Man'",
-      "url": "https://hypebeast.com/2026/12/hugh-laurie-apple-tv-the-wanted-man-series-official-trailer-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T02:45:57.000Z",
-      "summary": "Summary\nApple TV has released the first trailer for 'The Wanted Man', a UK thriller series created by George Kay and starring Hugh LaurieLaurie portrays organized crime boss Felix Carmichael, who resolves to break out of Staplehurt prison after being betrayed by someone inside his own firmCo-starrin",
       "hotness": 10
     },
     {
@@ -1252,25 +1725,14 @@
       "hotness": 10
     },
     {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-11T02:42:20.000Z",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "hotness": 10
-    },
-    {
-      "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit - Bloomberg.com",
+      "title": "Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5",
       "source": "Google News 经济",
       "sourceIcon": "📊",
       "lang": "en",
       "category": "经济",
       "publishTime": "2026-12-11T02:17:00.000Z",
-      "summary": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit  Bloomberg.com\nTexas power demand could triple over next 8 years on data center boom, grid operator says  Reuters\nERCOT releases audit results of hundreds of data center projects  KVUE\nData centers could boost Texas energy consumption by 2",
+      "summary": "Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns  Bloomberg.com\nTexas power demand could triple over next 8 years on data center boom, grid operator says  Reuters\nData centers could boost Texas energy consumption by 28% in 2027 — and triple it by 2032  The Texas Tribune\nERCOT release",
       "hotness": 10
     },
     {
@@ -1282,17 +1744,6 @@
       "category": "政治",
       "publishTime": "2026-12-11T02:11:29.000Z",
       "summary": "Outgoing Rep. Scott Perry (R-Pa.) will be taking the lead role of the fundraising arm of the House Freedom Caucus ahead of the 2028 campaign cycle. Freedom Caucus Fund executive director Allison Weisenberger told the Washington Post on Thursday Perry is expected to lead the hybrid political action c",
-      "hotness": 10
-    },
-    {
-      "title": "“稳”“新”“优”映照开局之年中国经济成色 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMmk0WTlUcWljdXJoN1JuaGhVSU9qcVF5VS0yMzZramROSkt3elY5NGlCOWFYVXdMTTlMaHBtc1VOcmpFcHhnelVacTJQZExqZlQ4WVpWMHdfWDdiaV83R1h6UWFBT3Zob2FoNWxVMUJOY1Nwd0VvcWpTYlJTNUYxMU9EWnJUQUtS?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T02:08:44.000Z",
-      "summary": "“稳”“新”“优”映照开局之年中国经济成色  新华网\n坚定信心、奋发进取，不断续写“两大奇迹”新篇章（社论）  人民日报\n一个“新”字连起今年明年经济工作重点  中国青年网\n习语丨“锐始者必图其终，成功者先计于始”  China Daily\n联播+｜中国“智”造新局  新浪新闻_手机新浪网",
       "hotness": 10
     },
     {
@@ -1340,17 +1791,6 @@
       "hotness": 10
     },
     {
-      "title": "52岁周迅坦言：当下最想组建家庭，但很难遇到那个人 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oLXZ6MnEwNURkVjUtdDlqRE55Z0Q2ajhFc2pRRUVIVEVGaDNZeXJuMUVpcmV6TjBJUkREbHlPbmo4NWZvZV9LZ0o4NFI?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T01:43:16.000Z",
-      "summary": "52岁周迅坦言：当下最想组建家庭，但很难遇到那个人  凤凰网\n52岁演员周迅谈人生“大结果”：想要一个家庭，难在没有这个人  新浪财经_金融信息服务商\n周迅自曝想组建家庭但很难：难在没这个人  中华网娱乐\n49岁周迅自曝离婚6年难再婚，没有这个人，全网沉默  360娱乐\n周迅自曝找另一半很难 缺一个具体的人  中华网",
-      "hotness": 10
-    },
-    {
       "title": "USDA launches review into 2 large meatpacking companies - NewsNation",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnQ2azBvVzNiaDF3S0JTeDRPNGxPaGpMS1c5Y1NQeDNUY3g3aGVJNm9rNEpmeWNMQ3V4Qmk2MzYyeHRPaUdNYkhjVGZsc1YwMFlkZ2JOS2JfVGo4VkltZzd3amp0RVlTclE2M3dUTXlWT3A3akpWeHFaemI4Tm85S1VqSXFEX2xDYUZfWHhqX1JTbTduQzdRNjBRZ9IBoAFBVV95cUxPSEhjSzJyVnZOU3huaHVQWEJKczhMMERjTGxRLVJsaFg4WXNja0ZydjZpNHZMb3l6eUtIdVJNWWlVekFraWNYMGg0TnhLNWR1UjR2cFNmR2pzNUc5T1k3TzJUa192T2ppbjNXempjeS1pOEgwT3Zha2RmNThwOU1nbWhjaGF0MjljLUZ1dTh4MV9YeDRxZTlUUDRrdzZRaXFi?oc=5",
       "source": "Google News 经济",
@@ -1384,17 +1824,6 @@
       "hotness": 10
     },
     {
-      "title": "'Spaceballs: The New One' Teaser Trailer Sees Parodies of 'Star Wars', 'Dune', and 'Avatar'",
-      "url": "https://hypebeast.com/2026/12/spaceballs-the-new-one-teaser-trailer-parodies-star-wars-dune-avatar-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-11T01:29:44.000Z",
-      "summary": "Summary\nAmazon MGM Studios has released the first official teaser trailer for 'Spaceballs: The New One', poking fun at 'Star Wars', 'Dune', and 'Avatar'Directed by Josh Greenbaum, the comedy sequel brings back original cast members Rick Moranis, Bill Pullman, and Mel Brooks alongside newcomers Lewis",
-      "hotness": 10
-    },
-    {
       "title": "The next BioShock is a new shooter called Memento Mori",
       "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
       "source": "The Verge",
@@ -1414,17 +1843,6 @@
       "category": "政治",
       "publishTime": "2026-12-11T01:27:20.000Z",
       "summary": "The Department of Justice (DOJ) charged former UFC fighters, a trainer and two professional gamblers in connection with allegedly rigging fights and bets on mixed-martial art contests using information not available to the public. An indictment unsealed on Thursday showed that one of the trainees of",
-      "hotness": 10
-    },
-    {
-      "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-      "url": "https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-11T01:22:06.000Z",
-      "summary": "Megaspeed on Wednesday disavowed any business connection to Chinese businessman Shuwei Shao, who the US Justice Department indicted on Tuesday.",
       "hotness": 10
     },
     {
@@ -1494,17 +1912,6 @@
       "hotness": 10
     },
     {
-      "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states - AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-11T00:53:00.000Z",
-      "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states  AP NewsSee more headlines & perspectives on Google News",
-      "hotness": 10
-    },
-    {
       "title": "'American Pie' singer-songwriter Don McLean dies at 81",
       "url": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
       "source": "DW News",
@@ -1516,17 +1923,6 @@
       "hotness": 10
     },
     {
-      "title": "“领航号”破壁 崇太长江隧道贯通 - 苏州新闻",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xaUk5cHFMc2hfXzRYcWpJTVc4ellmMERuaFBvVGM2VnNnMHpMa3VsYUdQeUUtczlBcmJEei00Tm5nWmFYQ1A4cmNpZUdpN3MxLTYxTEQ5U1VZeGxzM0pCeWVn?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-11T00:43:24.000Z",
-      "summary": "“领航号”破壁 崇太长江隧道贯通  苏州新闻\n“领航号”穿越长江成功“上岸” “硬核重器”挺起中国基建脊梁  上海热线\n高铁过江不减速 崇太长江隧道今日贯通  新浪财经_金融信息服务商\n世界最大直径高铁盾构机“领航号”贯通穿越长江隧道  光明网\n这条隧道集齐五个“超能力” 一个比一个硬核！  中国青年网",
-      "hotness": 10
-    },
-    {
       "title": "India-Bangladesh water treaty set to expire with no deal in sight",
       "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -1535,17 +1931,6 @@
       "category": "国际",
       "publishTime": "2026-12-11T00:42:04.000Z",
       "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "hotness": 10
-    },
-    {
-      "title": "Texas regulators to keep enforcing current hemp rules despite new federal THC ban - FOX 7 Austin",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWi1ORVNCTVhZUFVScks1U2E1VjFpUHJjLUhQdHJWRWZndWpmcl96ZHRQVV9ON3lPTmJOVVJSREU1eWx6ak1TVURQYlFfQWRlN0pRdlhJZmowN25uSk5wd3VXRFpGMFpYajVlTThKT0hxajZxNGdQeTZkaWhyajlOTDZYeG5WclRjYU1RR2hXN1lyZ2pQZnFBNHF4ckNuLVZzYndaMUlmZlYtRGFiZ2tZ0gG0AUFVX3lxTFBCUlZOdzZSNEVna1VrdjlYRHFEdml0OHBHNGt1M2hfZDcxOVZzLVlaTnVuVDc3R2RhTWs5TW44cnNkVmxSNkpOYzVpOEx2cUNEbVN3WnN4OGxQMjFxNnhhVE9ySXExZmdqaFRCNGFGdzlGUnFkNU9rTE9HanB1SkwtMC00YUszQXVKRW5zSUVMbjNsVnlVb3hFZnJJQjE2dlFjMS1NUENBUjFwemxrcWlwWUpaZA?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-11T00:35:05.000Z",
-      "summary": "Texas regulators to keep enforcing current hemp rules despite new federal THC ban  FOX 7 Austin\n‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses  CNN\nFederal THC ban takes effect Friday  Axios\nRand Paul on hemp ban: ‘They should be ashamed of themselves’  NewsNation\nOne vete",
       "hotness": 10
     },
     {
@@ -1578,7 +1963,7 @@
       "lang": "en",
       "category": "经济",
       "publishTime": "2026-12-11T00:20:29.000Z",
-      "summary": "Europe seeks to halt global US controls on AI hardware  Financial Times\nChip export control bills in peril as House fails to advance defense authorization measure  CNBC\nASML warns on US bill that could curb its China sales  Reuters\n‘A gun to our head’: Dutch Minister warns Congress not to steamroll ",
+      "summary": "Europe seeks to halt global US controls on AI hardware  Financial Times\nChip export control bills in peril as House fails to advance defense authorization measure  CNBC\nNetherlands makes final push to block new restrictions on chipmaking tools  The Hill\nASML warns on US bill that could curb its Chin",
       "hotness": 10
     },
     {
@@ -1692,50 +2077,6 @@
       "hotness": 10
     },
     {
-      "title": "Trump signs bill to update federal boxing rules",
-      "url": "https://thehill.com/policy/sports-gaming/6273473-trump-signs-boxing-law/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-10T23:26:38.000Z",
-      "summary": "President Trump signed the Muhammad Ali American Boxing Revival Act into law Thursday, updating federal boxing regulations and introducing new protections for fighters. The bill establishes the Unified Boxing Organizations that would “offer league-style systems with unified rules and integrated rank",
-      "hotness": 10
-    },
-    {
-      "title": "House sends permitting bill changes to Trump's desk",
-      "url": "https://thehill.com/newsletters/energy-environment/6273477-house-sends-permitting-bill-changes-to-trumps-desk/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-10T23:23:30.000Z",
-      "summary": "{beacon} Energy & Environment Energy & Environment   The Big Story  House sends permitting bill changes to Trump's desk The House has passed a bill that would tweak a major new bipartisan permitting law in an attempt to mitigate tribal concerns. © Jacqueline Martin, Associated Press The passage by v",
-      "hotness": 10
-    },
-    {
-      "title": "House passes Iran war powers resolution for fourth time",
-      "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-10T23:20:38.000Z",
-      "summary": "The House on Thursday passed a war powers resolution aimed at limiting President Trump’s military actions against Iran for the fourth time. The lower chamber passed the measure, championed by Reps. Thomas Massie (R-Ky.) and Ro Khanna (D-Calif.), by a vote of 213-208.  Four Republicans — Reps. Warren",
-      "hotness": 10
-    },
-    {
-      "title": "Intoxicating hemp ban posied to take effect",
-      "url": "https://thehill.com/newsletters/healthcare/6273460-intoxicating-hemp-ban-posied-to-take-effect/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-10T23:18:55.000Z",
-      "summary": "Presented by Healthcare Distribution Alliance {beacon} Healthcare Healthcare The Big Story  Intoxicating hemp ban posied to take effect Absent any last-minute relief, intoxicating hemp beverages, gummies and other products are set to be banned Friday.   © Amy Beth Bennett, South Florida Sun Sentinel",
-      "hotness": 10
-    },
-    {
       "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
       "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
@@ -1780,28 +2121,6 @@
       "hotness": 10
     },
     {
-      "title": "Trump administration seeks to seize land for contentious border construction in Texas's Big Bend region",
-      "url": "https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-10T22:55:46.000Z",
-      "summary": "The Trump administration has filed eminent domain lawsuits aiming to seize land from people living in Texas’s Big Bend region in order to facilitate border construction, a controversial topic in the area. Between last week and this week, the federal government has filed at least eight such cases, re",
-      "hotness": 10
-    },
-    {
-      "title": "Trump administration ends deportation protections for Lebanese immigrants",
-      "url": "https://thehill.com/homenews/administration/6273287-trump-terminates-lebanon-tps/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-10T22:54:07.000Z",
-      "summary": "The Trump administration on Thursday announced that it will terminate the Temporary Protected Status (TPS) for Lebanese immigrants in the U.S. Homeland Security Secretary Markwayne Mullin said that TPS for Lebanese migrants no longer met the law's requirements to have protected status \"after reviewi",
-      "hotness": 10
-    },
-    {
       "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
       "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
       "source": "CNBC Top News",
@@ -1842,29 +2161,7 @@
       "lang": "en",
       "category": "经济",
       "publishTime": "2026-12-10T22:35:00.000Z",
-      "summary": "New York City takes aim at how Amazon delivers your packages. Will other cities follow?  CBS News\nMamdani, Council strike deal on NYC Amazon delivery rules  ABC7 New York\nAmazon is losing the fight against Mamdani-backed delivery worker bill  Yahoo Finance\nMamdani is facing off with Amazon – and Ama",
-      "hotness": 10
-    },
-    {
-      "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhpaERjd1ZHVDBSWGVzNmtYM3o1dEc2cTlYdEFNSnZzZl9fM0dFdUc2eGVKZnRvcXd1M3djWGtaN0xKUFQ1OEU3RVllTkxFMm92dUpyWXhGNE9VZjJ5QmV3eWZnbWdqbDVHTGRLNDNRdEFuS3hpakZMVzhMeVNiZ0FBZWphR0Q1Z3o2OUlFR01TUQ?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-10T22:33:24.000Z",
-      "summary": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?  Yahoo Finance",
-      "hotness": 10
-    },
-    {
-      "title": "Colette Kress gets $20 million for 11 days as Nvidia CEO. Tim Teter gets $15 million more to stay - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNko4UVk1aE9SM1lDUVBCXzMwSGZoQndSNEdKdExqaEtLSTB6SHVEUHl3V0IyX09mTElLMnVDZndoN0x6Tld4M2dybWxxdjhPYlB2dGZaWGxDRk5KR0lQWlBVZGVDdXc3MngxZXhJbWh2TE1yNVE4OUJseTI4bVNVYUZzejdSTU54Rm5hZWdVYjctbjZBWnpGTHdPTkJoaUlTVTFQUjhn?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-10T22:27:00.000Z",
-      "summary": "Colette Kress gets $20 million for 11 days as Nvidia CEO. Tim Teter gets $15 million more to stay  Fortune\nNvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC  CNN\nNvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary  CNBC\nTaiwan",
+      "summary": "New York City takes aim at how Amazon delivers your packages. Will other cities follow?  CBS News\nMamdani, Council strike deal on NYC Amazon delivery rules  ABC7 New York\nAmazon is losing the fight against Mamdani-backed delivery worker bill  Yahoo Finance\nOpinion | Amazon’s delivery system is dange",
       "hotness": 10
     },
     {
@@ -1890,17 +2187,6 @@
       "hotness": 10
     },
     {
-      "title": "王毅：封闭只能落后，相互依存不是威胁 - 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yMjNrTFhmLTRHSUpiVkxEdFhsdVVJVlYzcG90RFlRYlVNZmxKZnY1Nkk1T0NMMkc4dE16VXA5RkwxbFNzMXgweFp4bFM5SEUxNTA3SXM2UHBYV2pFVEtZVVJicnBNRWlQYWh6ZWJzd1FISms?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-10T22:26:00.000Z",
-      "summary": "王毅：封闭只能落后，相互依存不是威胁  观察者网\n欧洲多国政要相继来华，外交部：愿同欧方促进世界和平稳定与繁荣  ThePaper.cn\n刘海星会见法国外长巴罗  新浪网\n王毅同法国外长巴罗会谈  中华人民共和国外交部\n中联部部长刘海星会见法国外长巴罗：支持欧洲战略自主  Sohu",
-      "hotness": 10
-    },
-    {
       "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
       "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -1909,17 +2195,6 @@
       "category": "金融",
       "publishTime": "2026-12-10T22:25:00.000Z",
       "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
-      "hotness": 10
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceIcon": "📈",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-10T22:15:00.000Z",
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
       "hotness": 10
     },
     {
@@ -1934,14 +2209,14 @@
       "hotness": 10
     },
     {
-      "title": "These investors didn’t blink when their retirement accounts fell 30%",
-      "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceIcon": "📈",
+      "title": "U.S. inflation cools sharply as gasoline prices drop - Axios",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZN21Yc0MxVjRtS3hiYnVqcTdkT2h3RXdpVkYyaURrSXczT2VnUHNXNmRaU08yd3U1R3VEcjVEeDFkS09xUFVHS1MxXzBoa0FWQzJKTE0zZkIzVHgwTjVBaTIxb1dIeXJZMnFz?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
       "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-10T22:13:00.000Z",
-      "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+      "category": "经济",
+      "publishTime": "2026-12-10T22:09:36.000Z",
+      "summary": "U.S. inflation cools sharply as gasoline prices drop  Axios\nU.S. consumer prices dip in November, but annual rate still 3.7%  CNBC\nConsumer prices fell in November for first time in five months, but inflation isn’t going away  CNN\nThe CPI report just showed how critical the Iran war is to inflation ",
       "hotness": 10
     },
     {
@@ -1953,281 +2228,6 @@
       "category": "科技",
       "publishTime": "2026-12-10T22:01:48.000Z",
       "summary": "Wine-dark seas. | Image: Universal\t\n\nChristopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing",
-      "hotness": 10
-    },
-    {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceIcon": "📈",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-10T22:01:00.000Z",
-      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "hotness": 10
-    },
-    {
-      "title": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-10T22:00:03.000Z",
-      "summary": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates  Bloomberg.com\nMajor central banks keep hiking rates, but next year could see some cuts  Reuters\nHEW: Full Sack of Rate Decisions  Smartkarma\nGlobal Rate Cycles Diverge as Fed Signals More Hikes and Australia Eyes Cuts  BigGo Finan",
-      "hotness": 10
-    },
-    {
-      "title": "AI Threat Imperils Even the Polarizing Crypto Protocol Tornado Cash - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcTVGek1LNTRTbFJMTk1zWEluNkNnMFEySVZqd2I4MzFVZ3M4Y0g5YU43YTdWYmFrT01EdHY4U0RoaXpLSjNvSjg0QkxlcGhpSmJSdDVYenNNYWIzWTlVaG1VTFEyajBmWEZtMU0xZ0VSM1ZVRTVEMmdrMzhrczZndmxwU0FHNEt4d055YzZ5Q19jLTEyMWpScEhRUVNsbXI0TmJ1QnBxZkREZ05IYmVZR1hNN1ZHNXl3TXpnQ0h3?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-10T22:00:01.000Z",
-      "summary": "AI Threat Imperils Even the Polarizing Crypto Protocol Tornado Cash  Bloomberg.com",
-      "hotness": 10
-    },
-    {
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "sourceIcon": "📱",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:59:56.000Z",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.\nAs part of the update, \"Supported third-",
-      "hotness": 10
-    },
-    {
-      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-      "source": "TechCrunch",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:58:08.000Z",
-      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-      "hotness": 10
-    },
-    {
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "source": "The Verge",
-      "sourceIcon": "📱",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:57:50.000Z",
-      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being.\nSony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases",
-      "hotness": 10
-    },
-    {
-      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-      "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceIcon": "📈",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-10T21:39:00.000Z",
-      "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
-      "hotness": 10
-    },
-    {
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "sourceIcon": "🪙",
-      "lang": "en",
-      "category": "区块链",
-      "publishTime": "2026-12-10T21:29:16.000Z",
-      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
-      "hotness": 10
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "sourceIcon": "📱",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:28:16.000Z",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regiona",
-      "hotness": 10
-    },
-    {
-      "title": "Nvidia Stock Falls Anew After Disclosure Of Risks - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3JmTWxuUHM0VkxqY0k3NUpSeHdYYXh5UjBoYkFzY0hvY0ZyWUxEY1FlSXpTMENHcDVYbU94Z3dVSlpyVjRORzFkSy1kMXNkVkhVTmdJLXE3NjEtN3F6ZXVabl8wX0NKQmc1SjFweDdFZkhxT3dBVzFBM2hDZW9QQ2Z5UlZHdkF1YXd2R2pldURPakF3LVJF?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-10T21:22:00.000Z",
-      "summary": "Nvidia Stock Falls Anew After Disclosure Of Risks  Investor's Business Daily\nNvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain  CNBC\nNvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1  Yah",
-      "hotness": 10
-    },
-    {
-      "title": "Nscale’s Data-Center Pause Sparks AI Selloff - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-10T21:21:00.000Z",
-      "summary": "Nscale’s Data-Center Pause Sparks AI Selloff  WSJ\nThe stock at the center of the AI collapse is cracking. Options traders are pouncing  CNBC\nNvidia-backed Nscale halts work on Anthropic data center over funding crunch  Reuters\nNvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, fi",
-      "hotness": 10
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:20:03.000Z",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "hotness": 10
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:14:59.000Z",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "hotness": 10
-    },
-    {
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "sourceIcon": "🪙",
-      "lang": "en",
-      "category": "区块链",
-      "publishTime": "2026-12-10T21:14:54.000Z",
-      "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
-      "hotness": 10
-    },
-    {
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "source": "TechCrunch",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:09:57.000Z",
-      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-      "hotness": 10
-    },
-    {
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-      "source": "TechCrunch",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-10T21:09:39.000Z",
-      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-      "hotness": 10
-    },
-    {
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-10T21:05:53.000Z",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "hotness": 10
-    },
-    {
-      "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-10T21:03:54.000Z",
-      "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
-      "hotness": 10
-    },
-    {
-      "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
-      "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "sourceIcon": "🇩🇪",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-10T21:01:00.000Z",
-      "summary": "Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
-      "hotness": 10
-    },
-    {
-      "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-      "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-10T20:58:39.000Z",
-      "summary": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
-      "hotness": 10
-    },
-    {
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "sourceIcon": "🪙",
-      "lang": "en",
-      "category": "区块链",
-      "publishTime": "2026-12-10T20:52:35.000Z",
-      "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
-      "hotness": 10
-    },
-    {
-      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-10T20:49:16.000Z",
-      "summary": "Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government.",
-      "hotness": 10
-    },
-    {
-      "title": "Trump brags that the economy is booming. His dire warnings signal that he’s worried. - Politico",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-10T20:45:00.000Z",
-      "summary": "Trump brags that the economy is booming. His dire warnings signal that he’s worried.  Politico\nTrump says Fed Chairman Warsh ‘doesn’t want to take on the board’  CNBC\nTrump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'  Yahoo Finance\nNatalie Harp took Trump’s de",
-      "hotness": 10
-    },
-    {
-      "title": "DOL Finalizes Rule Making It Easier to Put Crypto and Private Equity in Your 401(k) - FindLaw",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdjZvbzlwSjZ6Tk5LZUFLNjA0OUcyUWo2N0xhVWxaUThjQ3UzbElKZjVMck03M2U5RkFPOGU5cTdObmVhczBmazBiNjI2VV9xeXM2cmxVdTdWS3ROY21IZFpXdFUxd3Q3N3ZQbUV2ZXpwVFhwbTd4TG9FWmtNeUtvQU82blNwSlY3am10eXc2QkQ4WndQYXFDNEh6dF91cFVUTl9jczk4a2VaYWJjX0xJU3cyVnBzQTZnOHZWcFA5b0Z1RHJYeGQwcGZ4eHFXSlNpeGxv?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-10T20:43:11.000Z",
-      "summary": "DOL Finalizes Rule Making It Easier to Put Crypto and Private Equity in Your 401(k)  FindLaw",
-      "hotness": 10
-    },
-    {
-      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-10T20:12:34.000Z",
-      "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US\nCanada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.\nAnnouncing the plan on Thursda",
       "hotness": 10
     }
   ]
