@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T20:40:33.158Z",
-  "updatedAtBJ": "2026-12-29 04:40:33",
-  "nextRefreshAt": "2026-12-28T22:00:00.000Z",
-  "nextRefreshBJ": "2026-12-29 06:00:00",
+  "updatedAt": "2026-12-28T23:36:04.836Z",
+  "updatedAtBJ": "2026-12-29 07:36:04",
+  "nextRefreshAt": "2026-12-29T02:00:00.000Z",
+  "nextRefreshBJ": "2026-12-29 10:00:00",
   "totalCount": 200,
   "categoryCount": 10,
   "categories": [
@@ -19,28 +19,17 @@
     "中国"
   ],
   "categoryStats": {
-    "科技": 42,
+    "科技": 46,
+    "金融": 27,
+    "国际": 34,
+    "中国": 18,
     "Web3": 15,
-    "国际": 39,
     "政治": 15,
-    "金融": 26,
-    "中国": 17,
-    "区块链": 14,
-    "经济": 15,
-    "潮流": 17
+    "潮流": 14,
+    "经济": 16,
+    "区块链": 15
   },
   "articles": [
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T02:32:15.000Z",
-      "summary": "",
-      "hotness": 3954
-    },
     {
       "title": "US launches airstrikes on Cuba",
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
@@ -50,7 +39,18 @@
       "category": "科技",
       "publishTime": "2026-12-28T07:39:31.000Z",
       "summary": "",
-      "hotness": 3950
+      "hotness": 4633
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T02:32:15.000Z",
+      "summary": "",
+      "hotness": 4320
     },
     {
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
@@ -61,194 +61,18 @@
       "category": "科技",
       "publishTime": "2026-12-28T12:36:17.000Z",
       "summary": "",
-      "hotness": 2397
+      "hotness": 2753
     },
     {
-      "title": "Geoffrey Hinton wants open weights banned",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
       "source": "Hacker News",
       "sourceIcon": "💻",
       "lang": "en",
       "category": "科技",
-      "publishTime": "2026-12-28T16:47:41.000Z",
+      "publishTime": "2026-12-28T20:36:07.000Z",
       "summary": "",
-      "hotness": 716
-    },
-    {
-      "title": "OpenSSH 10.7",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T13:41:43.000Z",
-      "summary": "",
-      "hotness": 659
-    },
-    {
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T16:52:49.000Z",
-      "summary": "",
-      "hotness": 580
-    },
-    {
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T11:09:37.000Z",
-      "summary": "",
-      "hotness": 572
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T17:00:54.000Z",
-      "summary": "",
-      "hotness": 411
-    },
-    {
-      "title": "Joining Thinking Machines",
-      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T08:42:48.000Z",
-      "summary": "",
-      "hotness": 322
-    },
-    {
-      "title": "NetHack 5.0.1",
-      "url": "https://www.nethack.org/common/index.html",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T09:21:31.000Z",
-      "summary": "",
-      "hotness": 321
-    },
-    {
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T13:07:00.000Z",
-      "summary": "",
-      "hotness": 309
-    },
-    {
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-24T12:23:51.000Z",
-      "summary": "",
-      "hotness": 309
-    },
-    {
-      "title": "Playing chess with Astra and Fable",
-      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T08:31:20.000Z",
-      "summary": "",
-      "hotness": 308
-    },
-    {
-      "title": "QBasically",
-      "url": "https://www.qbasically.com/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T15:40:59.000Z",
-      "summary": "",
-      "hotness": 278
-    },
-    {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T03:45:35.000Z",
-      "summary": "",
-      "hotness": 275
-    },
-    {
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T12:43:26.000Z",
-      "summary": "",
-      "hotness": 239
-    },
-    {
-      "title": "Fsend – Computer-to-computer file transfer",
-      "url": "https://github.com/polius/fsend",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-25T21:47:00.000Z",
-      "summary": "",
-      "hotness": 176
-    },
-    {
-      "title": "Biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-26T19:49:28.000Z",
-      "summary": "",
-      "hotness": 154
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T18:06:20.000Z",
-      "summary": "",
-      "hotness": 120
-    },
-    {
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "sourceIcon": "💻",
-      "lang": "en",
-      "category": "科技",
-      "publishTime": "2026-12-28T19:39:32.000Z",
-      "summary": "",
-      "hotness": 111
+      "hotness": 1169
     },
     {
       "title": "Linux man-pages are no longer maintained due to lack of funding",
@@ -259,51 +83,139 @@
       "category": "科技",
       "publishTime": "2026-12-28T20:16:25.000Z",
       "summary": "",
-      "hotness": 94
+      "hotness": 909
     },
     {
-      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
-      "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "Hacker News",
       "sourceIcon": "💻",
       "lang": "en",
       "category": "科技",
-      "publishTime": "2026-12-28T18:07:30.000Z",
+      "publishTime": "2026-12-28T20:36:56.000Z",
       "summary": "",
-      "hotness": 61
+      "hotness": 788
     },
     {
-      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
-      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
       "source": "Hacker News",
       "sourceIcon": "💻",
       "lang": "en",
       "category": "科技",
-      "publishTime": "2026-12-25T23:54:59.000Z",
+      "publishTime": "2026-12-28T13:41:43.000Z",
       "summary": "",
-      "hotness": 52
+      "hotness": 731
     },
     {
-      "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
-      "url": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
       "source": "Hacker News",
       "sourceIcon": "💻",
       "lang": "en",
       "category": "科技",
-      "publishTime": "2026-12-28T18:28:15.000Z",
+      "publishTime": "2026-12-28T16:52:49.000Z",
       "summary": "",
-      "hotness": 49
+      "hotness": 728
     },
     {
-      "title": "File descriptors with strings attached",
-      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "Hacker News",
       "sourceIcon": "💻",
       "lang": "en",
       "category": "科技",
-      "publishTime": "2026-12-28T17:03:47.000Z",
+      "publishTime": "2026-12-28T17:00:54.000Z",
       "summary": "",
-      "hotness": 49
+      "hotness": 581
+    },
+    {
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-26T19:49:28.000Z",
+      "summary": "",
+      "hotness": 438
+    },
+    {
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-24T12:23:51.000Z",
+      "summary": "",
+      "hotness": 401
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T13:07:00.000Z",
+      "summary": "",
+      "hotness": 391
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T19:51:59.000Z",
+      "summary": "",
+      "hotness": 373
+    },
+    {
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T15:40:59.000Z",
+      "summary": "",
+      "hotness": 368
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T19:39:32.000Z",
+      "summary": "",
+      "hotness": 333
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T20:39:57.000Z",
+      "summary": "",
+      "hotness": 295
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T12:43:26.000Z",
+      "summary": "",
+      "hotness": 274
     },
     {
       "title": "Mosquito biting preferences at a large music festival",
@@ -314,7 +226,18 @@
       "category": "科技",
       "publishTime": "2026-12-28T19:36:56.000Z",
       "summary": "",
-      "hotness": 39
+      "hotness": 197
+    },
+    {
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T20:39:24.000Z",
+      "summary": "",
+      "hotness": 126
     },
     {
       "title": "Old cRPGs on a Cheap Plastic Handheld",
@@ -325,18 +248,656 @@
       "category": "科技",
       "publishTime": "2026-12-28T19:48:43.000Z",
       "summary": "",
-      "hotness": 24
+      "hotness": 115
     },
     {
-      "title": "R12288 Coordinates to Die (From the Antikythera Journal)",
-      "url": "https://coordinates.antikythera.org/",
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "url": "https://yacht-simulator.up.railway.app",
       "source": "Hacker News",
       "sourceIcon": "💻",
       "lang": "en",
       "category": "科技",
-      "publishTime": "2026-12-26T21:24:07.000Z",
+      "publishTime": "2026-12-28T20:35:37.000Z",
       "summary": "",
-      "hotness": 17
+      "hotness": 59
+    },
+    {
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T22:35:04.000Z",
+      "summary": "",
+      "hotness": 47
+    },
+    {
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T20:36:38.000Z",
+      "summary": "",
+      "hotness": 47
+    },
+    {
+      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
+      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T22:25:55.000Z",
+      "summary": "",
+      "hotness": 35
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T22:13:22.000Z",
+      "summary": "",
+      "hotness": 31
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T21:28:47.000Z",
+      "summary": "",
+      "hotness": 27
+    },
+    {
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T20:15:36.000Z",
+      "summary": "",
+      "hotness": 18
+    },
+    {
+      "title": "Show HN: Macbeth as Puppet Theater",
+      "url": "https://macbeth.10kilobyte.com/",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-27T12:07:51.000Z",
+      "summary": "",
+      "hotness": 14
+    },
+    {
+      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+      "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
+      "source": "Hacker News",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T22:04:21.000Z",
+      "summary": "",
+      "hotness": 11
+    },
+    {
+      "title": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-28T23:27:33.000Z",
+      "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+      "hotness": 10
+    },
+    {
+      "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T23:14:29.000Z",
+      "summary": "Hawks confirm All-Australian defender involved in ‘serious’ accident\n\nAFL working with club and relevant authorities to find 31-year-old\n\nHawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed.\nEmergency services were called to the river ",
+      "hotness": 10
+    },
+    {
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "source": "NPR World",
+      "sourceIcon": "🇺🇸",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T23:12:47.000Z",
+      "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+      "hotness": 10
+    },
+    {
+      "title": "今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式 - 天气网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpNENrcUVJSmhqUkJYdllTdzNqQmluSi1DZWd6QVZNU1B6OGg1OU1MUmIyaklySU50eFByc1hMVWJjbERGWDRCMlBrY3ozb2ZuRGI4alNpbXN3YnZ0?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T23:08:06.000Z",
+      "summary": "今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式  天气网\n今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪  光明网\n今天北京最高温重回冰点之上 早晚时段寒意不减中午风较大  央视网\n气象北京  新浪网\n强冷空气来“跨年”，北京新年第一天晨间气温将降至-10℃  新京报",
+      "hotness": 10
+    },
+    {
+      "title": "BTC price range on Dec 28, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEltOV9ncFBQcEtOcmNTX0d1dG1DOS10TGZyd1loNjAycUhCcFh5SENUMTRBSXluTmd1M2FMS1RGb3ZBWG1jSklPbjNJRHE2Wmc3Wjg4X01LdlFsN3dlTmM1dTJxQklBLUhVcjBuaHdlZjVMcVl3SC13S3dlRUFsYVctQThKWVpaRkRXZUFmeFNTMGdncUU3LW1oNG9ZaUxydGVrY1VRQ290Vk9Ya2s3TXlIRE9pUQ?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T23:02:47.000Z",
+      "summary": "BTC price range on Dec 28, 2026 at 7pm EST Crypto Prediction Market  Robinhood",
+      "hotness": 10
+    },
+    {
+      "title": "塞尔维亚公布总统选举初步计票结果 萨伊契奇获胜 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RM2VqUHZScFR4RzdVczhONjlFa3R1WGtBNllrXzRWTDlrb3UzMjJLOGstcXY4bi0yM1JCd1BlTUdoY05MTzRJcFl4SVM1NzVMQ0ZIdmRqeU5XQnIxSjRBM2hFNFBHQUdx?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T23:01:07.000Z",
+      "summary": "塞尔维亚公布总统选举初步计票结果 萨伊契奇获胜  央广网\n观天下·人物丨塞尔维亚新总统萨伊契奇：政治聚光灯下的化学教授  新华网\n塞尔维亚公布总统选举初步计票结果，萨伊契奇获胜  ThePaper.cn\n塞尔维亚总统选举：学生运动候选人赛伊奇宣布胜选  凤凰网\n塞尔维亚新总统，是这位化疗药物和抗病毒药物专家……  中华网新闻",
+      "hotness": 10
+    },
+    {
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T22:54:30.000Z",
+      "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states\n\nFollow our Australia politics live blog for latest updates\n\nVictoria and South Australia are preparing for a day of catastrophic fire danger on",
+      "hotness": 10
+    },
+    {
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-28T22:49:48.000Z",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "hotness": 10
+    },
+    {
+      "title": "Cuban president says US attacks constitute attempted ‘genocide’",
+      "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T22:44:01.000Z",
+      "summary": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating ",
+      "hotness": 10
+    },
+    {
+      "title": "Kevin Durant Brings Cowboy Boot Stitching to the Nike KD 19",
+      "url": "https://hypebeast.com/2026/12/kevin-durant-nike-kd-19-texas-black-orange-cowboy-boot-stitching",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-28T22:42:39.000Z",
+      "summary": "Summary\nKevin Durant wore a new black and orange Nike KD 19 against the Thunder in HoustonThe “Texas” colorway features cowboy boot-style stitching and has no confirmed release date\nKevin Durant took the floor in Houston on December 27 in a pair of Nike KD 19s with stitching straight out of a Wester",
+      "hotness": 10
+    },
+    {
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T22:36:53.000Z",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis\n\nGet our breaking news email, free app or daily news podcast\n\nPolice are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victor",
+      "hotness": 10
+    },
+    {
+      "title": "贺岁档电影片单发布 主要影片剧组主创亮相现场 - 新蓝网",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvbDVZN0M4VVhrLW81VlhiZ3lVYndCYjZXVklHUG52aWR1YW9WZjlmX1FLYWZiVk9HZXVBS0szMFV1Y01hVC1QRDhvZi0wQm8?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T22:35:00.000Z",
+      "summary": "贺岁档电影片单发布 主要影片剧组主创亮相现场  新蓝网\n迎新消费热潮涌动 节前市场购销两旺  央视网\n贺岁档片单，来了  新浪财经\n光影迎新春！2026贺岁档2027元旦档电影片单发布  搜狐网\n国产贺岁片走过近30年，中国电影如何迎接2027年开门红？  每日经济新闻",
+      "hotness": 10
+    },
+    {
+      "title": "Trump's surprise strike on Cuba, what to know",
+      "url": "https://thehill.com/newsletters/defense-national-security/6305071-trumps-surprise-strike-cuba-what-to-know/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T22:33:33.000Z",
+      "summary": "{beacon} Defense &National Security Defense &National Security   The Big Story  Trump's surprise strike on Cuba, what to know President Trump announced early Monday morning that the U.S. military struck targets in Havana, Cuba, after weeks of signaling intent to carry out an attack against the commu",
+      "hotness": 10
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "hotness": 10
+    },
+    {
+      "title": "几百万元被盗转！AI黑客盯上企业账户，银企直联安全告急，银行紧急提醒 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oeE92ZlVHY2dXWmVQbVphdS1VRjlucXRJRmVVaXltdmptS2syTmxtdy1EMllQWlczdTE5aks2N21lVk43bF95SWRSSjl3aUFuWWk2OW1KTEJHZw?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T22:29:00.000Z",
+      "summary": "几百万元被盗转！AI黑客盯上企业账户，银企直联安全告急，银行紧急提醒  上观\n内地首次金融业被AI黑客攻击！银行紧急通知拔U盾  新浪新闻_手机新浪网\nAI攻击企业财务系统！有直连银行账户被盗转损失1800万元，如何应对？  ThePaper.cn\n多家银行紧急排查“银企直连”安全漏洞，业内：24日后未再听说类似事件  凤凰网\nERP银企直连端口遭入侵，百万级资金损失如何发生  同花顺财经",
+      "hotness": 10
+    },
+    {
+      "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdEpwckRrV3plNUdMMVNYS2NOYlRFMWFVYmZGTkF4VFhfNXMtU2Zab0NKVG1SVGt2Y0dTUXFBM0pxYUFYS2NTcGpnMEpNVVdrQTFZOFU3M2xuYWd2WGNQR0plQTZhWk1KN3RhcVVwWE9sUDN3cTdnX1VYWXFRSzVPMkljYXpLS3VxczRhMmJSWGZhcmZCUHBKWS1wOHZNVFprblJJMlcxdk10QkJKX2E1UmR4elhYRzh1SEdyMzZvanBhcmx3NDlKcThTU1R6UFNTVkZyX1lfUDlyWlQ3eXpYNnljYXVoQmNSaXJqWnpyVzBueFdpQm1JLWJSMEEwR2RzR0w4RU5WUQ?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T22:26:38.000Z",
+      "summary": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further  The Motley Fool",
+      "hotness": 10
+    },
+    {
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T22:24:45.000Z",
+      "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’\n\nGet our breaking news email, free app or daily news podcast\n\nAustralia has opposed Donald Trump’s missile strikes on Cuba and urged the tw",
+      "hotness": 10
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Slips, Dollar Strengthens After U.S. Strikes Cuba - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaVh3QmlWc2Q0ckthdkdGTzlkUGhFOGd2RV9aQnlDYjZ3SGJUcEpfLXhtNkdWSWdlOGgzMWZxUGhtY3ZGUDZXS3ZSYnZ4NjlOQUdpU25TelliMkhEbEdzaVVETVpNUER2Qk0tdFhIVGZSOFJ5b1VHdVhuUFdpdDVHNlR2SERFd0U?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-28T22:24:00.000Z",
+      "summary": "Stock Market Today: Nasdaq Slips, Dollar Strengthens After U.S. Strikes Cuba  WSJ\nAsian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap  Bloomberg.com\nMarkets News, Dec. 28, 2026: Major Indexes Fall to Start Holiday-Shortened Week After U.S. Launches Strikes Against Cuba  Investopedia\nTrum",
+      "hotness": 10
+    },
+    {
+      "title": "Trump withholds signature on chip bills",
+      "url": "https://thehill.com/newsletters/technology/6305060-trump-withholds-signature-on-chip-bills/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T22:17:07.000Z",
+      "summary": "{beacon} Technology Technology   The Big Story  Trump won't sign chip bills, but will allow to become law President Trump said he would not sign an export control package that was passed by Congress to combat chip smuggling but he would let it become law. © Jacquelyn Martin, Associated Press “I am n",
+      "hotness": 10
+    },
+    {
+      "title": "古巴领导人参加游行抗议美国军事袭击 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0xyQXpnNmlsdWxvbHpKcjhHdFJSUFFmNWg2cWp3WmxuaFV3LUExRmJpSUdIbEVYOFhZbUljc2ZiTWJlQVRyODRqc3VYT1Z4RmtLRVdTcUdKczFiMjI2LWRrdXgzWGhfRTh0TU9NUnZrMTlmRkp5N1ozNUNQSERiYUZ3aGp4Zw?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T22:13:56.000Z",
+      "summary": "古巴领导人参加游行抗议美国军事袭击  新华网\nF-35战机、小直径炸弹、侦察机与空中加油机：美国对古巴打击行动细节揭秘  美国之音\n古巴宣布与美国断交 处于“全面战备状态”  新浪财经\n特朗普称他可能会与古巴领导层沟通  ThePaper.cn\n现场直击｜美国“荒唐的袭击”让哈瓦那在深夜惊醒  新华网",
+      "hotness": 10
+    },
+    {
+      "title": "李强分别会见泰国总理阿努廷、越南总理黎明兴、老挝总理沙伦赛 - 人民网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXeVhnNVlzbzltYXhPbTVTQ2FQT2lfWlZmZzZOcjcxVDNNV0NDTVFKY1pQeTRRTkx0cVJTcXNCX2wxMlIxWXdwMDNmYmNfZEMtNGVtcVNwdC05X3FSeHRrTVhBVmNtbzhROFhRbWp0OA?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T22:12:00.000Z",
+      "summary": "李强分别会见泰国总理阿努廷、越南总理黎明兴、老挝总理沙伦赛  人民网\n李强会见泰国总理阿努廷  新华网\n李强主持中柬泰三方领导人会晤- 中国日报网  China Daily\n中柬泰三方领导人会晤发表桂林共识  新浪网\n阿努廷：中泰柬下周商讨如何实现泰柬边境持久和平  联合早报",
+      "hotness": 10
+    },
+    {
+      "title": "李强出席澜沧江—湄公河合作第五次领导人会议 - 人民网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHXzd6SzdiVXBpbVRDbkZJVjhwTG5UdmNQdGwwVGxfQjJadXE1R0FUXzd6WUVmb2ZwUG1WVEFndWRuM0xqai1UcUdGVTJsTUZ2SzZrWWdsN0FOVVhLYUxvN0Z5WUFyaGxkcUhUOEhuOA?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T22:11:00.000Z",
+      "summary": "李强出席澜沧江—湄公河合作第五次领导人会议  人民网\n李强会见老挝总理沙伦赛  新华网\n澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”  央视网\n缅甸总统为何半年两度访华 寻求经济复苏与安全治理支持  中华军事\n全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年  昆明信息港",
+      "hotness": 10
+    },
+    {
+      "title": "Stocks dip to start last week of 2026",
+      "url": "https://thehill.com/newsletters/business-economy/6305046-stocks-dip-last-week-of-2026/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T22:09:50.000Z",
+      "summary": "{beacon} /a> Business & Economy Business & Economy   The Big Story  Stocks dip after U.S. strikes Cuba Stocks dipped slightly on Monday, starting off the final week of the year on a negative note after the U.S. struck Cuban military targets.  © Yuki Iwamura, Associated Press The Nasdaq Composite clo",
+      "hotness": 10
+    },
+    {
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-28T22:02:35.000Z",
+      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "hotness": 10
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "sourceIcon": "🪙",
+      "lang": "en",
+      "category": "区块链",
+      "publishTime": "2026-12-28T21:59:07.000Z",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "hotness": 10
+    },
+    {
+      "title": "普京：俄导弹因技术故障误入芬兰 将彻查此事 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80QVMzTTFLVmxMWTdnTndHSC1keXg0dFpDUVozNXRON1U0OVlZVnhFNDNtM0xaRzJHUU5KU19YQjkxa3pWRFBENVdISlBiTXkzdDNWVHJrX0QtT2JPMUpXN0ZJU0xSa1UyY21jTUlCZGFIQ0QyUlpFZGxZWFNWQQ?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T21:43:50.000Z",
+      "summary": "普京：俄导弹因技术故障误入芬兰 将彻查此事  新华网在Google 新闻上查看更多头条新闻和观点",
+      "hotness": 10
+    },
+    {
+      "title": "BGIN: Amendment: SEC Form F-3/A filed by Bgin Blockchain Limited - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZFc0RlIxRTRBN0dfSEt1OTVlbkVRUk5aU1h5QmhVakx1a1pWNjFlMnltWmwzcjZDeDdJS3ZETlFZUlo2WUMtUC1yQm5FdVFtdS15SGFZQjR1WDRLRTFzWFRwMHQtdlI3UmRmVG1NdWdrczRHUkgxQ1ZhQlBkTjV3QzZRTTZ6Z1hjeDRTcmNiT185TGN6TU1rbk9LZWFHUWpK?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T21:39:00.000Z",
+      "summary": "BGIN: Amendment: SEC Form F-3/A filed by Bgin Blockchain Limited  Quantisnow",
+      "hotness": 10
+    },
+    {
+      "title": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+      "url": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T21:37:19.000Z",
+      "summary": "Democratic Senate Leader Chuck Schumer (N.Y.) is leading the call for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before Congress while under oath about the reason the Trump administration chose to launch strikes against Cuba.  “Today’s belated call with a handful of",
+      "hotness": 10
+    },
+    {
+      "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
+      "url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T21:33:43.000Z",
+      "summary": "Dozens of newly created Polymarket accounts placed winning bets on the U.S. striking Cuba in the days and hours leading up to Monday’s military action against the island nation, according to a report from Betting Intelligence (BetInt). The group flagged 61 accounts that wagered a combined $17,000 on",
+      "hotness": 10
+    },
+    {
+      "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0JjV2c4VlgzNl84a1FDWTd6RXR5T28tWmpYV2JOT3hFeml5WWFDNF9jZENBUi01OXJoWks3MU40YzJ1NUFJclNneUZYQjhISmtfOVZNYXplZUhLOWlqWnk1NkNveG1VZXI0a0JBNUVIdUdmRldnMzJBNFh0ME5Yb1FUeG0zYVkyc0dobkNKcWFXbGpjMmxaLXBMdHc1dzMweUU0YUl1LXdMTnhuMnFuY2ZLclZwVTQwRi1ITmo0Y3ZFZW1BVkxSM25IWF9HZ19QN0tzQXJTVXQ?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T21:33:00.000Z",
+      "summary": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?  24/7 Wall St.",
+      "hotness": 10
+    },
+    {
+      "title": "Cruz, Cotton come out in support of Trump's Cuba strikes",
+      "url": "https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T21:29:56.000Z",
+      "summary": "Sens. Ted Cruz (R-Texas) and Tom Cotton (R-Ark.), both seen as possible 2028 presidential contenders, have backed President Trump’s recent strikes against Cuba. In a post Monday afternoon on the social platform X, Cruz, who is of Cuban descent, said the Cuban government “had transformed the Havana n",
+      "hotness": 10
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T21:27:00.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "hotness": 10
+    },
+    {
+      "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXJYY0o2T3ZCYzZEX2tmbXBXQ00ybmYtRkI0Rk9yQ2RTMmV4ZmFWeE5GRFhzb2ZXNldmRHFKU0FtZll0QmxsMHp4UV9EN05oc0RMT3hoWFlYT0pDaUF6NzBwMk82QnRIdGhDVk9BLXRkMG1vU2pmYXlKY28wY1JXMUx3TXRxNXprXzV5RkxMc3NHTDQ0dEZjWTFMM2lPUQ?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-28T21:27:00.000Z",
+      "summary": "Equifax credit score settlement deadline is here. Consumers may receive up to $280  AP News\nEquifax's $100m settlement deadline: Texans have until Monday to file  NBC 5 Dallas-Fort Worth\nLast chance to claim share of $100 million Equifax settlement: Who qualifies  LiveNOW from FOX\nCould you qualify ",
+      "hotness": 10
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "sourceIcon": "💻",
+      "lang": "en",
+      "category": "科技",
+      "publishTime": "2026-12-28T21:24:37.000Z",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "hotness": 10
+    },
+    {
+      "title": "McEntee: Cuba attack 'makes more sense than Iran'",
+      "url": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T21:23:17.000Z",
+      "summary": "Former White House aide John McEntee said the overnight strikes on Cuba make more sense than the war in Iran but added “we’ll see” how it all plays out. “I mean we gotta wait and see, right? It makes more sense than Iran, I’ll say that,” McEntee said, according to videos on social media. “It’s...",
+      "hotness": 10
+    },
+    {
+      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "source": "CNBC Top News",
+      "sourceIcon": "💰",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-28T21:22:53.000Z",
+      "summary": "Oil prices ‌dropped on Monday despite a brief spike following the U.S. military strike on Cuba.",
+      "hotness": 10
+    },
+    {
+      "title": "Jeffries says House Democrats will advance Cuba war powers resolution next week",
+      "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T21:21:46.000Z",
+      "summary": "Speaker-designate Hakeem Jeffries (D-N.Y.) said House Democrats will advance a war powers resolution next week prohibiting President Trump from engaging in further hostilities against Cuba. Jeffries said in a video clip posted to social platform X that “our country is in the midst of a devastating a",
+      "hotness": 10
+    },
+    {
+      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T21:19:55.000Z",
+      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday\n\nGet our breaking news email, free app or daily news podcast\n\nA New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the ",
+      "hotness": 10
+    },
+    {
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T21:19:24.000Z",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government\n\nUS attacks Cuba – live updates\n\nWhy has the US attacked Cuba?\n\nDonald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’",
+      "hotness": 10
+    },
+    {
+      "title": "Jordan Brand Lets London’s Creatives Style Its Spring 2027 Lookbook",
+      "url": "https://hypebeast.com/2026/12/jordan-brand-spring-2027-london-lookbook-3stacks",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-28T21:16:06.000Z",
+      "summary": "Summary\n3stacks directed Jordan Brand’s Spring 2027 lookbook in LondonThe cast styled their own looks, including the Air Jordan ’72 and Free the Youth x Air Jordan 3\nIt takes a second to spot the Air Jordan ’72 in Jordan Brand’s Spring 2027 lookbook. A pair of jeans nearly swallows the low-tops, lea",
+      "hotness": 10
+    },
+    {
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "sourceIcon": "🪙",
+      "lang": "en",
+      "category": "区块链",
+      "publishTime": "2026-12-28T21:14:45.000Z",
+      "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
+      "hotness": 10
+    },
+    {
+      "title": "国际油价28日下跌 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFlnRTcyUkVqa3h6Yk5mdlg0YmlteW10SnF4NGhwUW5WMERDVmRmeHNhbzQ1NDNMd1Q5ZGw0QVRHRzZWRlRja3loa092eWRQcE1lS244N282ai0xUkwzTHFwN2JPNGN2ZzExZ2lWWmhfZXRVcUtjQjQ5a2FJelNYMTVZNG1qNEVOUjFNYmlQQ1NTVzZRVGcyaW1R?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T21:03:38.000Z",
+      "summary": "国际油价28日下跌  新华网客户端在Google 新闻上查看更多头条新闻和观点",
+      "hotness": 10
+    },
+    {
+      "title": "SEC proposal could bring crypto and tokenized assets to brokerage accounts - PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTRiQ0hiX2Qwa2pXWDlOZVFZMDA1UDIxSko5OWZsRlEwZnRPeVVISlhycVo1dFVva2xsUzVaZ1d3VV82ampEU3ZFcmJ5UVhmWUpNUDRnSzk4ZHVEQ1REdmtYVTVrUmhkdXFtZWttekFIc2FEVWExREJ6VUJTdmZPUnpyaXNyNmFUMlRJUDNJWVFmWUZYRFZsTy05WHItVjh3N25Z?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T21:02:44.000Z",
+      "summary": "SEC proposal could bring crypto and tokenized assets to brokerage accounts  PrimeXBT",
+      "hotness": 10
+    },
+    {
+      "title": "‘Harry Potter’ Breaks HBO’s Series Premiere Record by 18 Million Viewers",
+      "url": "https://hypebeast.com/2026/12/harry-potter-hbo-uk-christmas-day-ratings-game-of-thrones",
+      "source": "Hypebeast",
+      "sourceIcon": "🔥",
+      "lang": "en",
+      "category": "潮流",
+      "publishTime": "2026-12-28T21:02:21.000Z",
+      "summary": "Summary\nHarry Potter and the Philosopher’s Stone drew 46.8 million viewers globally in three daysHouse of the Dragon held HBO’s previous record with 28.8 millionThe second episode of Harry Potter drew 43.1 million viewers\nUpdate (December 28, 2026): Harry Potter and the Philosopher’s Stone drew 46.8",
+      "hotness": 10
+    },
+    {
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceIcon": "📈",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-28T20:59:00.000Z",
+      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+      "hotness": 10
+    },
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinTelegraph",
+      "sourceIcon": "🪙",
+      "lang": "en",
+      "category": "区块链",
+      "publishTime": "2026-12-28T20:56:12.000Z",
+      "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+      "hotness": 10
+    },
+    {
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceIcon": "📈",
+      "lang": "en",
+      "category": "金融",
+      "publishTime": "2026-12-28T20:55:00.000Z",
+      "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+      "hotness": 10
+    },
+    {
+      "title": "Bitstamp’s Institutional Clients Accounted for 55% of Robinhood’s Crypto Trading Volume - Finance Magnates",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVzVTby1ROFhnR3oza0p0azVkbUhSSFlyaTVidE9fNThlamhQYVROanhXMEZTMVhLV3VWN2syZGhwd1ktczNqUnZxNjk1ZkNXenN5ZEdkZjdNdDZ3Mmc5RFUtaEc1SGFkMEk3QjVVUmJDNHRVVkp5U0NsMEpHTWJWZnd4OEdOUFM5cVdjSlNWcG9vbWRkdXY5S3FXUldpSEJhcmhDekZaam9VZlJfM1Y2elRjaHprZDJWaUE1cEsxQzU?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T20:54:44.000Z",
+      "summary": "Bitstamp’s Institutional Clients Accounted for 55% of Robinhood’s Crypto Trading Volume  Finance Magnates",
+      "hotness": 10
+    },
+    {
+      "title": "Mamdani says he discussed 'illegal' Cuba attack with UN chief",
+      "url": "https://thehill.com/homenews/6304903-mamdani-condemns-trump-cuba-strike/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T20:44:32.000Z",
+      "summary": "New York City Mayor Zohran Mamdani (D) on Monday denounced President Trump’s military strike on Cuba as an “act of war,” calling on the administration to halt its military operations against the island nation. “Overnight, our federal government bombed Cuba in an act of war and a clear violation of i",
+      "hotness": 10
+    },
+    {
+      "title": "Reversing Medicaid cuts is first priority, Jeffries says",
+      "url": "https://thehill.com/homenews/house/6304881-jeffries-set-reverse-medicaid-cuts/",
+      "source": "The Hill",
+      "sourceIcon": "🏛️",
+      "lang": "en",
+      "category": "政治",
+      "publishTime": "2026-12-28T20:35:02.000Z",
+      "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) announced that his first priority when Democrats take control of Congress next week is to reverse the Trump administration’s cuts to Medicaid.  “Just one week from today, during this appointed hour, Democrats will officially take control of the House of",
+      "hotness": 10
     },
     {
       "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
@@ -347,6 +908,17 @@
       "category": "Web3",
       "publishTime": "2026-12-28T20:34:24.000Z",
       "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
+      "hotness": 10
+    },
+    {
+      "title": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHU1WTVGU2F5WlJ2VWhzUkExNjJpQURQdHJSam93VHZsbEgyTjE0V0lyY2xBc3pucmRzVDA4azkzeFFpTWhySHF0ZXlEdURoOFZjMXUtdFdzNDZUNUNmWVJnMVR2UEpUbVBNdkU2Zm1pSEgtNUNkVjBHbjE0YXlLeTdSeXp6UUJReGpYNXM5bXBtcEI2ZHJERF9qTUhVb2h5aWxxQXlWRUdncWZYUUFnczctckdtRm1rcHBjb1hlSUtDbjVzVkU3Q3dYeGltT3h2OEdvc0dn?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T20:34:24.000Z",
+      "summary": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts  CoinDesk",
       "hotness": 10
     },
     {
@@ -383,17 +955,6 @@
       "hotness": 10
     },
     {
-      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-28T20:13:00.000Z",
-      "summary": "Oil prices ‌dropped on Monday despite a brief spike following the U.S. military strike on Cuba.",
-      "hotness": 10
-    },
-    {
       "title": "Le Pen criticizes Cuba strikes; Trump lashes out at Macron",
       "url": "https://thehill.com/homenews/administration/6304833-trump-cuba-strikes-criticism/",
       "source": "The Hill",
@@ -405,36 +966,36 @@
       "hotness": 10
     },
     {
-      "title": "HYPE price on Dec 28, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFktTlc0VllkMHNuUTJLcjFpNC1tTjJVcXZvbkR0S2x4WGY0Vm5NeU1XTmgwVWRPVUNtYWhYRnc3dHlJaTNyWWYyOHRYU2RmQkI0R1NLeVRsMnpnLVAzYU1IMWhnOWh1b2paTnVCSWxMS2VEUGFSZTM5ZEk4MVZqMXNoWmd4RGJzOHhCTDhqbzVEaExSTlpRbE5Na25HV2VoVVZlUndkYXlCOFh4OEw0?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
+      "title": "FAA investigating close call between private plane and Delta flight in Kansas City airspace - KSHB 41 Kansas City",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN3kzTDFhUzZLZTRDTktoWFVZbllseDYxLTQ5OTR0azF4b2N6a2t3V1pWeFp6X0J6M2d6bHB4TDQ2dy1RTVlVYWcyUWx5V3E3MEw0Zms0MWFBbGxRMXlMNDlETUZPbWNCbGNPb2k4YnNLUlQyZnU2M3gyei1Fb3lMcU1hQjB4LXFuTjR0c1h4SUgtWWpuOUNublprQ1Y3TFl1cDJBS2dNMTRBSFYwS0V4THJHa0p6bFpFM04wMmhoektXRXhBWHN3?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
       "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T20:05:35.000Z",
-      "summary": "HYPE price on Dec 28, 2026 at 4pm EST Crypto Prediction Market  Robinhood",
+      "category": "经济",
+      "publishTime": "2026-12-28T20:08:13.000Z",
+      "summary": "FAA investigating close call between private plane and Delta flight in Kansas City airspace  KSHB 41 Kansas CitySee more headlines & perspectives on Google News",
       "hotness": 10
     },
     {
-      "title": "铁路今起实行新列车运行图丨早读四川 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUmJyNUdaYWFHRlRWVHgxbXVRcUh1TE5Oa1VYNUY2S2Rwb3p4bUtNVjFabFR3V19QUnVzaFU3elpuQVN5SkRIcXRWSS1pVjFscmJUdmhNUmNLSXBiTV8ydnFBNDZoX1dZaDF0dDVPVU5iSzlpbzIxX1BOQl93dHdCMEJ1S3Nvb0p5eG4ydzFlaVJmeU9FRGpSNENWQ29VV2FIamU4cHNvZ1BRaVRCSmI1dTc5MkdSdktiSG1sazdOY1BHUG9yWHBmaDZyQ1N5SkYtSlkzUFlicng?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T20:05:15.000Z",
-      "summary": "铁路今起实行新列车运行图丨早读四川  新浪财经在Google 新闻上查看更多头条新闻和观点",
-      "hotness": 10
-    },
-    {
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "source": "The Guardian",
       "sourceIcon": "🇬🇧",
       "lang": "en",
       "category": "国际",
       "publishTime": "2026-12-28T20:02:43.000Z",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth\n\nUS attacks Cuba – live updates\n\nWhy has the US attacked Cuba?\n\nGet our breaking news email, free app or daily news podcast\n\nRallies in support of Cuba are planned in several Australia",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth\n\nUS attacks Cuba – live updates\n\nWhy has the US attacked Cuba?\n\nGet our breaking news email, free app or daily news podcast\n\nProtest rallies are planned in several Australian cities af",
+      "hotness": 10
+    },
+    {
+      "title": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks - Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTmk1Y1lXOUJIcU9NOGlRNEIyZnF0OXQtYzdFLUkxOUFBeHJGUEFYSEQ1eFNJLXVkNWFnSXhlREl1d0NzaUszeDB2YzlGYWFEQURQN0Q0U0Y3QVp3WU54MlljY0c5a0dES1N1Q1M4MEZKX0Z5NGp0TmlmRlFQRzJPeTNUNDFfT2tRZ21lUkZwUUhHT0NjZG0yQ1NHNA?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T20:00:00.000Z",
+      "summary": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks  Bitcoin News",
       "hotness": 10
     },
     {
@@ -581,17 +1142,6 @@
       "hotness": 10
     },
     {
-      "title": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObHJIeURVaDQxd2hzSGFVRW5ieEtsT0lZS19rdFdPTG9hckdvMk9SNUlWNWhYTHdpa213b1A1Rmc3LVE2Mjc0RUtESUVHekdna255LXY5bWJmWl9CVDhSZWthOWxoeXhGdDU3NHNFMVBXTHNiVVowOW1NTFN3Y3JaN0JjZUR6TngxdHA5b0JZM1ZQUHAzSkxfZGQwcEljSUp2bHNnQVUzWFJpWHVILVRkNl8zT0xXYWJDUWo1NlRLMU1nZVdLVGdsT2ZvM04zakNZM1VWYktic2Vpa3BKUzc4R2NOUjRMMWZqNy0wOUpZVHBFNzA?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T19:17:00.000Z",
-      "summary": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict  WSJ\nPolymarket bets placed before US strikes on Cuba, report says  Reuters\nSome well-placed early Polymarket bets on Cuba attack raise suspicions of insider trading  Seeking Alpha\nDozens Of Brand New Polymarket Accounts Made",
-      "hotness": 10
-    },
-    {
       "title": "Republican warns Cuba could spur Democratic push to 'Defund the Military'",
       "url": "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/",
       "source": "The Hill",
@@ -614,17 +1164,6 @@
       "hotness": 10
     },
     {
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-28T19:13:57.000Z",
-      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "hotness": 10
-    },
-    {
       "title": "Will gas prices rise after US strikes Cuba? What to know - USA Today",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1MwTWJucEp6cWRyYXR1ekFrcVJOQ1N0V0NXX0EyWXBuNFgwSE9sNFhfbWJHNWw0NDhCVDI1cEswaWlJcGt2N29ROXIwdVNrYndsVmRSRFIwaUw0Z2NSUDBJX3BadF9KT3JwLU5RVlBwU00ycFBjaHo5SjdmeFBoQWpyeGprNmdodWRKMmVDM3lZQQ?oc=5",
       "source": "Google News 经济",
@@ -632,18 +1171,7 @@
       "lang": "en",
       "category": "经济",
       "publishTime": "2026-12-28T19:11:00.000Z",
-      "summary": "Will gas prices rise after US strikes Cuba? What to know  USA Today\nTrump’s Cuba strikes expose risks to US oil and gas exports  Politico\nEnergy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy  Axios\nFirst the Strait of Hormuz, now Straits of Florida: Cuba strike hi",
-      "hotness": 10
-    },
-    {
-      "title": "This map shows why the strike on Cuba is rattling the natural-gas market",
-      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceIcon": "📈",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-28T19:10:00.000Z",
-      "summary": "Oil and liquefied natural gas that are shipped from the Gulf of Mexico, also known as the Gulf of America, have to run past Cuba to reach the world.",
+      "summary": "Will gas prices rise after US strikes Cuba? What to know  USA TodaySee more headlines & perspectives on Google News",
       "hotness": 10
     },
     {
@@ -658,14 +1186,14 @@
       "hotness": 10
     },
     {
-      "title": "South Korea Wants Quantum Threats Considered When Crypto Exchanges Pick Coins to List - unchainedcrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQkNzdTJlSUFzOWdRR2NxaDRweDJFaVZwYTMtUW9fTHJMTnBjYzRCMTFEakVDMjZEOGdxYV9zdy10Ymo1V0pJaktVYWJBLVhuWG1mZXlvYVZ4SzJQVi02eFloV3VNaUdNb3FRUmt0dDlqbFpMQTBrSzRUSWt5LTY5b3hfQnNPTWtnZXViRGN0ZldLQXZUYVdwTzRVOS02OUFUNjBkelBpR0tqeno4LXBCVzZaMHE?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
+      "title": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTRiMk5qeDBrZ2JUek5VMm5qZXVISXhiRGE3eV9WUkRhcW8tNHRwYWQ4UmhIb181cTNSYWR6YjZ3WnFScHlzV181ajBVV3paZEcyX2VJMGJMVVRBQWY0cmVRZXlvM294bERYbWJCb0Q5YjNmR254NWpRWUdOc0NKdENYcEpTSldSeGkyZjdmNVJNbW5LanBxZ1A4MTdRNFpPVmxjaw?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
       "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T19:05:00.000Z",
-      "summary": "South Korea Wants Quantum Threats Considered When Crypto Exchanges Pick Coins to List  unchainedcrypto.com",
+      "category": "经济",
+      "publishTime": "2026-12-28T19:06:00.000Z",
+      "summary": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men  AP NewsSee more headlines & perspectives on Google News",
       "hotness": 10
     },
     {
@@ -680,50 +1208,6 @@
       "hotness": 10
     },
     {
-      "title": "Live updates: Trump defends Cuba attack as Democrats vow action",
-      "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T18:48:00.000Z",
-      "summary": "The U.S. military struck Cuba overnight following months of tensions between the two countries. President Trump, who announced the strike on a military facility and naval shipyard in the Port of Havana, held a news conference from his Mar-a-Lago resort in Florida on the entry. He warned in a post on",
-      "hotness": 10
-    },
-    {
-      "title": "巴西民众抗议美国对古巴军事行动 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjBoQzF5dHlkMElnRktPNVh5eGI4em9PMWNWV083MmZwMWRBVkNDbTFvVWpqN2VYei00RXFyRk52emxBUTE0QmZmbGEwWnNIYXhTWk9DWXBmMmZBUnRPT2RRT0d2bHNzN3B2NFJadWc4YTc5NVV3Vi1pWDZjczRhaElIR1ZCQQ?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T18:44:13.000Z",
-      "summary": "巴西民众抗议美国对古巴军事行动  新华网\n象征性赢学？美国“精准打击”古巴背后的政治算计  观察者网\nF-35战机、小直径炸弹、侦察机与空中加油机：美国对古巴打击行动细节揭秘  美国之音\n美军只空袭古巴不抓人：马杜罗模板缺少关键半张  凤凰网\n古巴否认与美国进行任何谈判  央视网",
-      "hotness": 10
-    },
-    {
-      "title": "Georgia Supreme Court pauses order overturning state House Democrat's victory",
-      "url": "https://thehill.com/regulation/court-battles/6304697-house-election-residency-challenge/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T18:40:30.000Z",
-      "summary": "The Georgia Supreme Court has paused a lower court order that overturned Democrat David Dillie's victory in a state House election after opponents argued he did not meet residency requirements as a candidate, granting a temporary stay. This order does not overturn or reverse the lower court’s decisi",
-      "hotness": 10
-    },
-    {
-      "title": "Best Crypto Casinos I Tested – Top Bitcoin Casinos Ranked for 2027 (My Honest Reviews) - Houston Press",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWhLdzNrQURaSUVMc1d5RkljQnM1WGh1SExNdUxxWUNhSHd0cU1tOV9ldXo1N1RvN2oyaUNnSG5qMG55T0ROeWxnT0FkQ3NuZHJXaTM4dExIdWFDRHhGNGtYWlFjM3I4SGVmckVNTDNRRU12OG9zSTdwRkNheFVlREgyTzdsVGVsbXEtdW9KZUlPcHpEQndLRmc5S3FSLXRxZjNWMUVQZXVHUkJUZFVrZ0gtaUFNRFhKNmZ0cmstUQ?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T18:36:55.000Z",
-      "summary": "Best Crypto Casinos I Tested – Top Bitcoin Casinos Ranked for 2027 (My Honest Reviews)  Houston Press",
-      "hotness": 10
-    },
-    {
       "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
       "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
       "source": "CNBC Top News",
@@ -732,17 +1216,6 @@
       "category": "金融",
       "publishTime": "2026-12-28T18:21:59.000Z",
       "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "hotness": 10
-    },
-    {
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T18:20:10.000Z",
-      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack\n\nWhy has the US attacked Cuba, and what might happen next?\n\nUS attacks Cuba – live updates\n\nCuban Americans in Miami’s neighborhood known as Little Havana filled the streets on Monday to",
       "hotness": 10
     },
     {
@@ -757,58 +1230,14 @@
       "hotness": 10
     },
     {
-      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "source": "CNBC Top News",
-      "sourceIcon": "💰",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-28T18:11:48.000Z",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "hotness": 10
-    },
-    {
-      "title": "Taiwan asserts autonomy after Trump refers to island as 'China'",
-      "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T18:02:31.000Z",
-      "summary": "Taiwan’s Ministry of Foreign Affairs (MOFA) criticized President Trump for calling the country a part of China following his refusal to sign an export control package focused on cutting off China’s access to advanced computer chips. “Taiwan is Taiwan. Taiwan & China are not subordinate to each other",
-      "hotness": 10
-    },
-    {
-      "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-      "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T18:00:26.000Z",
-      "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’\n\nUS attacks Cuba – live updates\n\nWhy has the US attacked Cuba?\n\nLeftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba, with the region’s larges",
-      "hotness": 10
-    },
-    {
-      "title": "Dive bar in southern Minnesota to close as owners assess its future - Bring Me The News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE43anAyNHdZX0l2dmhYNEpEaGdsSnJuUDk0TmNRal9oM25SSzJ0bGtSZTgzLVhSQVk4MWlvYkNVZGpCUUd1T2lIRXhoamxDMWhqbmNodmZXNVZlNGNSa1hldHpBcnk2RVRUekdtMGp5X2V6UjNWbXAyOWhldHViVHA5ZEJBbGxRR2cwQURkeExNMTBvemNHQkRBODJWQUJUZHd4OElDQzd0UVE5MEpiTkF6cUo?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T18:00:00.000Z",
-      "summary": "Dive bar in southern Minnesota to close as owners assess its future  Bring Me The News",
-      "hotness": 10
-    },
-    {
-      "title": "Trump signs major veteran benefits bill into law",
-      "url": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T17:49:02.000Z",
-      "summary": "President Trump on Monday signed a major veterans benefits package into law, extending benefits and compensation for veterans, families and caregivers. The Major Richard Star Take Care of America’s Veterans Act, a bill that received bipartisan support, will allow combat-wounded, medically retired ve",
+      "title": "年内A股回购增持量质齐升 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uMU1UTU15NEk2b0dUd2tkWURrb0VGcEM5ZXZZNWV0akN1UGNKdDR5QjVPUXhjZHk3UVcxSEZMUTluYlFTZTlRQnhNT2VrZXAxOGd5VFppU2JHTzE5ekNBN2VvUUtoQQ?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T18:05:49.000Z",
+      "summary": "年内A股回购增持量质齐升  东方财富\n沪市主板本周超60家公司释放积极信号，29份“提质增效重回报”2.0方案出炉  ThePaper.cn\n用真金白银回馈市场的16家公司（附股）  财富号\nSince December, more than 140 positive announcements have been densely released on the STAR Market, with leading companies simultaneously driving share buybacks, increased holdings, and operational breakt",
       "hotness": 10
     },
     {
@@ -834,36 +1263,14 @@
       "hotness": 10
     },
     {
-      "title": "李强会见越南总理黎明兴 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFdnSFpqcHNJSnlNdGlPSjhPTDZnLWRyWkFwQ2hTR2ZWRjROZ0pxWVpQQ0ZCQVFyQmk1R0FPU1lHVHlHV2RJQ2JjSm1mR245ZEJiam5RUE9MTVltYTBYSUJJZ094T3lfLWltbFJnRmlwdGEwcExERVpDbXpvMUR4STFWbXRZTFpBUTI3OEx3?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T17:44:50.000Z",
-      "summary": "李强会见越南总理黎明兴  新华网\n李强会见老挝总理沙伦赛  新华网\n缅甸总统为何半年两度访华 寻求经济复苏与安全治理支持  中华军事\n澜湄合作下一个十年，人工智能如何破局？  搜狐网\n全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年  昆明信息港",
-      "hotness": 10
-    },
-    {
-      "title": "Trump says Fed a bigger enemy to US than China, Russia",
-      "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
+      "title": "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
       "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T17:42:39.000Z",
-      "summary": "President Trump on Sunday again blasted the Federal Reserve for raising interest rates, calling the central bank a greater enemy to the U.S. than China or Russia. “We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us",
-      "hotness": 10
-    },
-    {
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T17:40:38.000Z",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government\n\nUS attacks Cuba – live updates\n\nWhy has the US attacked Cuba?\n\nDonald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’",
+      "category": "经济",
+      "publishTime": "2026-12-28T17:42:00.000Z",
+      "summary": "Trump says Fed a bigger enemy to US than China, Russia  The Hill\nThe Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates  CNBC\nTrump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.  Barron's\nTrump calls the Fed America’s biggest ene",
       "hotness": 10
     },
     {
@@ -878,17 +1285,6 @@
       "hotness": 10
     },
     {
-      "title": "5 takeaways on Cuba strikes as Trump says 'we're not finished'",
-      "url": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T17:32:05.000Z",
-      "summary": "President Trump said Monday that Cuba presented a national security threat to the U.S. as he explained his rationale for authorizing U.S. strikes on a military facility and naval shipyard in the communist country.  The president said the U.S. military targeted Cuban drones, which he described as “so",
-      "hotness": 10
-    },
-    {
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "source": "CNBC Top News",
@@ -897,17 +1293,6 @@
       "category": "金融",
       "publishTime": "2026-12-28T17:31:11.000Z",
       "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-      "hotness": 10
-    },
-    {
-      "title": "Trump puts Cuba on the clock after strikes",
-      "url": "https://thehill.com/newsletters/1230-report/6304522-trump-puts-cuba-on-the-clock-after-strikes/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T17:30:08.000Z",
-      "summary": "{beacon} It’s Monday. And the breaking news out of Cuba overnight means the work week between Christmas and New Year's Day is certainly not off to a quiet start. Let's get right to it.    In today's issue: Trump says Cuban retaliation would be 'foolish'  Jeffries: House Dems will prioritize Medicaid",
       "hotness": 10
     },
     {
@@ -933,14 +1318,14 @@
       "hotness": 10
     },
     {
-      "title": "古巴外长：所有古巴领导人将与人民一道战斗在最前线 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wYUJrT25ZdmlOTnptNG9EeWxIaTN2aEV4cHhiN21uZkJDUURGRkNfS1k4OUpfWlQwZEhPQ3llaGxlaTNPVnFZQS0wM1lwdkZyVGVQWG5zTnhBQW91TldmTw?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T17:05:52.000Z",
-      "summary": "古巴外长：所有古巴领导人将与人民一道战斗在最前线  东方财富\n古巴与美国断交 要求美方人员限时离境  新浪财经\n多国驻古巴大使与古巴外长举行会议  凤凰网\n古巴称已请求召开联合国大会和安全理事会紧急会议  ThePaper.cn\n一国宣布从古巴撤走外交人员，美国表态 局势紧张引关注  中华网新闻",
+      "title": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObHJIeURVaDQxd2hzSGFVRW5ieEtsT0lZS19rdFdPTG9hckdvMk9SNUlWNWhYTHdpa213b1A1Rmc3LVE2Mjc0RUtESUVHekdna255LXY5bWJmWl9CVDhSZWthOWxoeXhGdDU3NHNFMVBXTHNiVVowOW1NTFN3Y3JaN0JjZUR6TngxdHA5b0JZM1ZQUHAzSkxfZGQwcEljSUp2bHNnQVUzWFJpWHVILVRkNl8zT0xXYWJDUWo1NlRLMU1nZVdLVGdsT2ZvM04zakNZM1VWYktic2Vpa3BKUzc4R2NOUjRMMWZqNy0wOUpZVHBFNzA?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-28T17:03:44.000Z",
+      "summary": "Dozens of Newly Created Polymarket Accounts Won Bets on U.S.-Cuba Conflict  WSJ\nPolymarket bets placed before US strikes on Cuba, report says  Reuters\nDozens of new Polymarket accounts win bets on Cuba strikes: Analysis  The Hill\nPolymarket Bettors With Amazing Luck Win Big on Cuba Strike  Gizmodo\nD",
       "hotness": 10
     },
     {
@@ -951,18 +1336,7 @@
       "lang": "zh",
       "category": "中国",
       "publishTime": "2026-12-28T17:03:18.000Z",
-      "summary": "特朗普总统表示，不会签署芯片出口管制法案，但将让其生效成法  美国之音\n特朗普称不会签署相关芯片法案 外交部回应  东方财富\n特朗普改口：严重损害美中关系，我不签  观察者网\n美国紧盯3纳米，日本却发现中国在另一条战线悄悄拿下37%  新浪财经\n华尔街无法再为美国踩刹车  36氪",
-      "hotness": 10
-    },
-    {
-      "title": "Fitzpatrick calls for 'legal consequences' for officials over Cuba strikes",
-      "url": "https://thehill.com/homenews/house/6304411-fitzpatrick-calls-cuban-strikes-unauthorized/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T17:02:47.000Z",
-      "summary": "Outgoing Rep. Brian Fitzpatrick (R-Pa.) on Monday called for “legal consequences\" for any U.S. officials who violated federal law in the process of launching strikes against Cuba, claiming that the move was an unauthorized action.  “With this morning’s strikes on Cuba, the War Powers Act of 1973 has",
+      "summary": "特朗普总统表示，不会签署芯片出口管制法案，但将让其生效成法  美国之音\n特朗普称不会签署相关芯片法案 外交部回应  东方财富\n特朗普改口：严重损害美中关系，我不签  观察者网\n特朗普发醒世猛言：我不签，因为它意味着中美战争甚至世界大战  凤凰网\n美国紧盯3纳米，日本却发现中国在另一条战线悄悄拿下37%  新浪财经",
       "hotness": 10
     },
     {
@@ -974,6 +1348,17 @@
       "category": "Web3",
       "publishTime": "2026-12-28T17:02:25.000Z",
       "summary": "Google is putting crypto-cracking guardrails on Gemini  CyberScoop",
+      "hotness": 10
+    },
+    {
+      "title": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlZSQVNNeGF1VGxybG5VdVQ2NEFTbFFpMHl2QXZGTWdEejExNXZfS2s0UGczRVBuOG1ZaWdDUk9BSzlXTGx6TFJxbjc0ellacFNkSFNnd1Rjc2tEOG1KYlNKbS1URXZnRUtLUTVNTkRVS3ZVWS1tdWVQZEtVdjRXN2lRcGh0c1pfSlQ5ckljdFdWem9hSzF2LWlaMF9iWWFobVRPZVlsZlRkQjUxU1E?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-28T17:00:02.000Z",
+      "summary": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)  The Motley Fool\nBest Stocks To Buy In 2027 As Money Managers Look Beyond Big Tech  Forbes\n2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027  Yahoo Finance\nAlphabet: Why Google May be the best Magnificent Seven stock for",
       "hotness": 10
     },
     {
@@ -999,17 +1384,6 @@
       "hotness": 10
     },
     {
-      "title": "Khanna calls for Democrats to impeach Trump after Cuba strikes",
-      "url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T16:50:32.000Z",
-      "summary": "Rep. Ro Khanna (D-Calif.) on Monday said Democrats should make impeaching President Trump their first order of business when they regain control of Congress next month. “The first thing Democrats must do after being sworn in on January 3 is impeach Trump,” Khanna wrote in a post on the social platfo",
-      "hotness": 10
-    },
-    {
       "title": "SCEX Gets Vietnam's No. 01 Crypto Exchange License - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUJGMzduT2VndWp3NG1lZVRGaFFJVVU2Wi1pMG9wSUo4NDhXalduWWh3UjRaYnMweVNKNHlnU2FUU3huUWg5ZHZPRkVZcHBkcjEwREhVS0pvV25UeF83OGtJelMzUThFNTNpdjF2VTdEX2xSZFBhU0VkcGQyM3RfOGJxMGVIUXVYQi10UzlRc0VBc090dXhxY1NtdHVaN2x3UENlVGhQUQ?oc=5",
       "source": "Google News Web3",
@@ -1029,17 +1403,6 @@
       "category": "Web3",
       "publishTime": "2026-12-28T16:47:56.000Z",
       "summary": "Crypto had a terrible year. Wall Street is pushing ahead anyway.  Yahoo Finance",
-      "hotness": 10
-    },
-    {
-      "title": "Trump refuses to say where Cuban drones came from",
-      "url": "https://thehill.com/policy/defense/6304448-trump-refuses-to-say-where-cuban-drones-came-from/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T16:47:01.000Z",
-      "summary": "President Trump on Monday refused to say where Cuba had acquired the drones that were the central justification for the U.S. military to attack Havana earlier in the morning.  “We don’t want to say,” Trump said from his Mar-a-Lago resort in Florida when asked which country gave Cuba the drones.  Tru",
       "hotness": 10
     },
     {
@@ -1087,17 +1450,6 @@
       "hotness": 10
     },
     {
-      "title": "FAA bars commercial flights from Cuban airspace",
-      "url": "https://thehill.com/policy/transportation/6304205-trump-strikes-havana-military-targets/",
-      "source": "The Hill",
-      "sourceIcon": "🏛️",
-      "lang": "en",
-      "category": "政治",
-      "publishTime": "2026-12-28T16:38:04.000Z",
-      "summary": "The Federal Aviation Administration (FAA) on Monday barred American commercial flights from flying in Cuban airspace, after U.S. forces struck Cuban military targets. The FAA’s Notice to Air Missions (NOTAM) bars commercial pilots from flying at all altitudes in the Havana region because of safety r",
-      "hotness": 10
-    },
-    {
       "title": "Why Cuba's economy is collapsing",
       "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
       "source": "DW News",
@@ -1109,47 +1461,36 @@
       "hotness": 10
     },
     {
-      "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？ - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PdHFVcG4zVHlKdy1fWWs0TmpMLXJ5SGl0bmM1bk45UlIxNmpxamsxRV96RWJlOGIzQUlLUVE4WDY2bHRrV0N3OHVXMk9xVE9aMGhXOGIzOE05d1VmS2YxQzBpN3VCbEpx?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T16:24:51.000Z",
-      "summary": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？  中国新闻网在Google 新闻上查看更多头条新闻和观点",
-      "hotness": 10
-    },
-    {
-      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T16:16:31.000Z",
-      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis\n\nGet our breaking news email, free app or daily news podcast\n\nPolice are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victor",
-      "hotness": 10
-    },
-    {
-      "title": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response. - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1Z0UDFxdk81NmdHMUZ1V3I5Y2U3NzdQM2RrZ3V3WTRtQUpnOEk5a0hRMTRqRG9FLWZRMWdoOFRxUGgzMW1LaDZray1QVDV5S2xWaWY4dU1EZzhCNDIzRXFoa0pxaGIwYUlqa0hfdHR3M0ZCMGVXUU9fU2JQd2FNenBGSWVQZ2tGZEtrQ2RYY29kNWlFS0p1b0xsV1BUU1ctSmFSeHZn?oc=5",
+      "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
       "source": "Google News 经济",
       "sourceIcon": "📊",
       "lang": "en",
       "category": "经济",
-      "publishTime": "2026-12-28T16:16:00.000Z",
-      "summary": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response.  Business Insider\nChina's BYD is racing ahead in EV sales. Congress is pumping the brakes on sales in the U.S.  CBS News\nElon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active ",
+      "publishTime": "2026-12-28T16:25:00.000Z",
+      "summary": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents  Fortune\nChina's BYD is racing ahead in EV sales. Congress is pumping the brakes on sales in the U.S.  CBS News\n‘Have you seen their car?’: Tesla falls behind a Chinese company Elon Musk on",
       "hotness": 10
     },
     {
-      "title": "Bitcoin falls below $49,000 as crypto market loses over $43B in 24 hours - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHpSRXM4NXBWLTUwRVdmd3V3RVhXNFNiVFNuMHpxcUhBeGVLQlFQV2l5T3VveXRfNUZnQWluS1Rta0pRS2E2ZmpXOE5sczRLQ2luTldiTFFtOGc2S2o0Sjlsa2JPSURVU09FN3Q4ZmNSY3NMV0lvTDR6cW1yNjhmeUJpVE1PMmlsM2dCdjk1TDNCWnN6NWpqQkpsaFkyNG94eUhXTmZ1anJzQXZxdjRwNA?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
+      "title": "黄轩在《美顺与长生》中如何演绎长生这个角色？ - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1FlLUh3Yk9DOU41NThPWGw4NVEzNU5HUWRSZnlXTTh0Z0xQclZVdVJNZ3dtSlpZR005M0dfUXAtOWNGenVYeS1tckk4MzlWTXZSUnJmR2w5OGVCcmFBamFxUVdteWlFRGV0TXB5Q2ZUdlU5MWJUZzdjYmJrZnp2UQ?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T16:16:47.000Z",
+      "summary": "黄轩在《美顺与长生》中如何演绎长生这个角色？  新浪网\n内娱亲友团集体发力，黄轩新剧今晚开播，这阵容确实硬|美顺与长生|黄轩|赵长生|杨子姗_新浪新闻  新浪网\n《美顺与长生》看片会在京举办  人民网\n白山取景电视剧《美顺与长生》今日播出  凤凰网\n《美顺与长生》有何看点 烟火气中的温暖现实主义  中华网娱乐",
+      "hotness": 10
+    },
+    {
+      "title": "Bernie Sanders calls out billionaires 'preparing for doomsday': 'What do they know that we don’t know?' - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWG9acTNMdWlfOUdhcjcwbjNjcFpRZW9aR2o2Ry1GOExOZHZBXzliNTRyb24tc3pNSklJXzBySDBQNm8wYkRCVTJPZzdQX3BSOXYtYVhncHlvVVNOYzJUakQ1Qms5Q2daVHBBVjhHYlR1b1BHN2NqUXBXcl8wdWFUNFY1ODZQNWlmUkF1bg?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
       "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T16:10:08.000Z",
-      "summary": "Bitcoin falls below $49,000 as crypto market loses over $43B in 24 hours  Anadolu Ajansı",
+      "category": "经济",
+      "publishTime": "2026-12-28T16:04:00.000Z",
+      "summary": "Bernie Sanders calls out billionaires 'preparing for doomsday': 'What do they know that we don’t know?'  Fortune\nSam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?  The New York Times\nSam Altman's Apparent Doomsday Bunker Reportedly Got Bigger  Gizmodo\n‘We can survive off-gri",
       "hotness": 10
     },
     {
@@ -1208,47 +1549,14 @@
       "hotness": 10
     },
     {
-      "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3dBelJIQlNaZGdMOTY4RkNZVzRvbkw5ckRsYTM5OEFWR3hmTVVTQkRUQlZfV0RfdlE1SVhkQ3MyTXdoMFo5QWRHVk81b0UwV1VBd2IzajhTMVhUZERVR19yNFhYOHIxZ0RTcl9nNFRqVFRlU2Zub3lYRGZXbVN6eWZMZi1xX1FWdmpr?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T15:44:00.000Z",
-      "summary": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss  Barron's",
-      "hotness": 10
-    },
-    {
-      "title": "‘So sad it ended this way’: Portland doughnut mainstay abruptly shuts down after 14 years - OregonLive.com",
+      "title": "'So sad it ended this way' — Blue Star Donuts closes all Portland shops after 14 years - OregonLive.com",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON0xxbjVXcUw3Wm1udnZXanQ4SkdDblM0Nl8xUzlob1dMUFh5Z0J1Sml2bE14bmdvYVFTQzV6UEpMcHotNE41c3R6b0trQkhMMFhiLVl5a0NyM0VVcGE3ZXhxWE9vdk5lbE84OTBZcG9oTTBBMHdmd0F2SHVZbmw0QmlyOTRKX0JCcGxFMkRpQTYxa2oxOHR0TldlUTM5S2VDYzNvYXI5cUx4NWtzUlVpMVRJNnJUaG94TnRXYllyNGlkOE1nOVRVeFhlZ2dqZw?oc=5",
       "source": "Google News 经济",
       "sourceIcon": "📊",
       "lang": "en",
       "category": "经济",
       "publishTime": "2026-12-28T15:42:00.000Z",
-      "summary": "‘So sad it ended this way’: Portland doughnut mainstay abruptly shuts down after 14 years  OregonLive.com\nBlue Star Donuts closes after 14 years of hand-making donuts  KATU\nBlue Star Donuts closes all four Portland locations after 14 years  KGW\n‘Heavy hearts’: Blue Star Donuts abruptly closes all st",
-      "hotness": 10
-    },
-    {
-      "title": "Markets face two new threats as a wild year draws to a close",
-      "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceIcon": "📈",
-      "lang": "en",
-      "category": "金融",
-      "publishTime": "2026-12-28T15:39:00.000Z",
-      "summary": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
-      "hotness": 10
-    },
-    {
-      "title": "西班牙欧罗巴航空公司取消近两日往返古巴航班 - 北京日报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlhaU1c2bHV3XzBOVVBuSWVuZEdSWTRnWmhMZXlBbzAwYTVuTXIyOEpkRUttWkdRc0gxcWx1WmFQVVlvNWtCYk1ZWmhjekxINVNGSWhaa013ZHhQOFBPeGI3YTkzdEE2VjJHWFlYOWFSMkFlM281Tmk0MFZXOGx3WA?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T15:26:44.000Z",
-      "summary": "西班牙欧罗巴航空公司取消近两日往返古巴航班  北京日报\n古巴将对关塔那摩附近空域实施临时限飞  观察者网\n美国要求该国航班避开古巴领空  新京报\n“因执行特殊行动”，美联邦航空局对飞往迈阿密航班实施管制措施，美媒称美政府正加紧策划军事打击古巴，此前美军舰被拍到出现在古巴近海  ThePaper.cn\n美国又要对一国动武？20架战机、海军基地舰集结，民航管制延长！  QQ News",
+      "summary": "'So sad it ended this way' — Blue Star Donuts closes all Portland shops after 14 years  OregonLive.com\nBlue Star Donuts closes after 14 years of hand-making donuts  KATU\nBlue Star Donuts closes all four Portland locations after 14 years  KGW\nPopular donut chain closes all stores after 14 years  TheS",
       "hotness": 10
     },
     {
@@ -1263,17 +1571,6 @@
       "hotness": 10
     },
     {
-      "title": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks - Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTmk1Y1lXOUJIcU9NOGlRNEIyZnF0OXQtYzdFLUkxOUFBeHJGUEFYSEQ1eFNJLXVkNWFnSXhlREl1d0NzaUszeDB2YzlGYWFEQURQN0Q0U0Y3QVp3WU54MlljY0c5a0dES1N1Q1M4MEZKX0Z5NGp0TmlmRlFQRzJPeTNUNDFfT2tRZ21lUkZwUUhHT0NjZG0yQ1NHNA?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T15:21:54.000Z",
-      "summary": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks  Bitcoin News",
-      "hotness": 10
-    },
-    {
       "title": "Here's when it may make sense to reduce your 401(k) contributions",
       "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
       "source": "CNBC Top News",
@@ -1282,17 +1579,6 @@
       "category": "金融",
       "publishTime": "2026-12-28T15:15:10.000Z",
       "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
-      "hotness": 10
-    },
-    {
-      "title": "FAA issues temporary flight restriction at Austin airport for ‘VIP movement’ - KXAN Austin",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdnA5TXp5cG1zYS1BWmpCb0J3OUE0LTdNWWJDcXVYaG94VFlDRnVKNGtCV3VLR3pNQ2JiNTZuUGY2VFI4eG9yM1RUSlJCbVVFMTNjQUwzdzF5bGlWLS1SclJZNV9odnE5cHQ4S3FmTXhpUkxRMHhkZ1hqTTdUcGpyN0xCRHpmVldGeW1sTjY0T0xYdDVxcF80RzlMQTN0bFg1Y2psUXpsUGxldWMwZGdmSjZJN3pNLURMNl8tWFpocmg1QldqM2Y2UNIBzgFBVV95cUxOYTZSVENHR0xQM0dzWGZscTZEYlZiNHB5LUJxUkxJRm5qbDc3dzRMcXNtbGNmTTJXT1IxV2ppTEl3ejc1enR1MVByM3hvSEtCQWpVTnVmTkNDcFc3RzRMbFFwWHFzU1N4RzJDNmFNaU5fWmtnNUlyWXdWdnhGSXFNV1lucmdhN0pObEdmeXhHZFZzaVpaODlKZk9fQktQVFU0bDlWelotOGRJVU9zNjRiS19HZFNJQ3Itb2RJdVRsLVBlejNhaEJfTWszQUdYZw?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T15:14:45.000Z",
-      "summary": "FAA issues temporary flight restriction at Austin airport for ‘VIP movement’  KXAN AustinSee more headlines & perspectives on Google News",
       "hotness": 10
     },
     {
@@ -1340,14 +1626,25 @@
       "hotness": 10
     },
     {
-      "title": "Dollar climbs on chip curbs, Cuba strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
       "source": "Google News 经济",
       "sourceIcon": "📊",
       "lang": "en",
       "category": "经济",
-      "publishTime": "2026-12-28T14:51:43.000Z",
-      "summary": "Dollar climbs on chip curbs, Cuba strikes  ReutersSee more headlines & perspectives on Google News",
+      "publishTime": "2026-12-28T14:52:00.000Z",
+      "summary": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group  WSJ\nSurgery Partners weighs engaging with UnitedHealth's counteroffer  Axios\nUnitedHealth Tries To Crash Buyout Of This Surgical Firm  Investor's Business Daily\nUnitedHealth Group (UNH) Made An Unsolicited Offer For A Care P",
+      "hotness": 10
+    },
+    {
+      "title": "西班牙欧罗巴航空公司取消近两日往返古巴航班 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xS1FYRTJyM25XeEM1RU9qR3J3WWtJNlJ3WVhPOXZmZFpyeHNjUFZxOTZFdEhjSTFRR3duWV9jV3IwMDJBNjBGd2R2ODY3MEtpd0gyN0NvaVB6cDg1T1NReHhzYmg5TlFRMnZpSTBJT2dockJ1d3h2VFEyRnR5QQ?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T14:51:53.000Z",
+      "summary": "西班牙欧罗巴航空公司取消近两日往返古巴航班  新华网\n美国延长古巴空域飞行禁令 多家航空公司调整航班  中国日报网\n古巴将对关塔那摩附近空域实施临时限飞  观察者网\n美国禁止美客机进入古巴领空  搜狐网\n汉莎航空暂停飞越古巴及周边相关空域 安全考虑暂定24小时  中华网新闻",
       "hotness": 10
     },
     {
@@ -1370,6 +1667,17 @@
       "category": "国际",
       "publishTime": "2026-12-28T14:43:16.000Z",
       "summary": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
+      "hotness": 10
+    },
+    {
+      "title": "日本在全国范围增建弹药库有何图谋 备战意图明显 - 中华网新闻",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16cDJTRmNxOEJVV1BqOENDa0FQZHREMDhzZlUtN1h2bnFySjV0WFp4Q2xmeU5UYmt6Nm1xdTd6Uzl5NXBIZGVadmtGWXZEb0tWZjdTbks5MWVCX1JkSUJndy1VMGYxNzdtWFNtQjRfRWw?oc=5",
+      "source": "Google News 中文",
+      "sourceIcon": "🇨🇳",
+      "lang": "zh",
+      "category": "中国",
+      "publishTime": "2026-12-28T14:33:45.000Z",
+      "summary": "日本在全国范围增建弹药库有何图谋 备战意图明显  中华网新闻\n闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？  中国日报网\n大批日本民众集会批评自卫队乱象 反对扩军修宪  新浪财经\n日本新版“安保三文件”的三重危险转向（环球热点）  人民网-日本频道\n朝鲜连发檄文改口战犯国，无需中方出手？ 真相让人倒吸凉气！  搜狐网",
       "hotness": 10
     },
     {
@@ -1417,17 +1725,6 @@
       "hotness": 10
     },
     {
-      "title": "日本文部科学大臣因丑闻辞职 筹款争议引发政坛震动 - 中华网新闻",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zWEtacEtnY0VUQ1BUaEpsRjJuaks0UzU2QXNucklEYlhpZGlrSG9JWXFCcTBDX1BwaHJJV2IyYlVmR3BSOGl0dmxKbVNOaGdONGdCcnFscE9KSXY3dGsxVXBxbmpfem1mOWFxRzVsaEY?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T14:11:04.000Z",
-      "summary": "日本文部科学大臣因丑闻辞职 筹款争议引发政坛震动  中华网新闻\n罔顾民意日本自民党各地方分支重启筹款派对--国际  人民网\n高市政府被批“把权力当儿戏” 民众对政治不信任感加剧  中国网\n关芳弘辞职  ThePaper.cn\n曾获高市早苗反复力挺的关芳弘，递交辞呈  凤凰网",
-      "hotness": 10
-    },
-    {
       "title": "Can Africa build its own humanoid robots?",
       "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf",
       "source": "DW News",
@@ -1436,17 +1733,6 @@
       "category": "国际",
       "publishTime": "2026-12-28T14:09:00.000Z",
       "summary": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?",
-      "hotness": 10
-    },
-    {
-      "title": "多地银企直联支付账户遭AI攻击，有企业出现千万级损失 - 川观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzYzdYRVItN2ZJWjBtWmZwS1VaT0xLakN1MnRGZl9yZHo2SUcyRGVZNDMwVmhpUlJ5cDlrWmMxVnJIOXlQNmUzeUxBcXZZUQ?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T14:09:00.000Z",
-      "summary": "多地银企直联支付账户遭AI攻击，有企业出现千万级损失  川观新闻\n内地首次金融业被AI黑客攻击！银行紧急通知拔U盾  新浪新闻_手机新浪网\nAI攻击企业财务系统！有直连银行账户被盗转损失1800万元，如何应对？  ThePaper.cn\n金蝶内部人士：已有数家规模较大的客户被转走数百万元至数千万元资金  凤凰网\nERP银企直连端口遭入侵，百万级资金损失如何发生  同花顺财经",
       "hotness": 10
     },
     {
@@ -1461,6 +1747,17 @@
       "hotness": 10
     },
     {
+      "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
+      "source": "The Guardian",
+      "sourceIcon": "🇬🇧",
+      "lang": "en",
+      "category": "国际",
+      "publishTime": "2026-12-28T14:00:21.000Z",
+      "summary": "Exclusive: Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election\n\nGet our breaking news email, free app or daily news podcast\n\nThe head of Queensland’s powerful Council of Unions has called for “renewal” of the state Labor party in a",
+      "hotness": 10
+    },
+    {
       "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
       "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
       "source": "The Verge",
@@ -1472,14 +1769,14 @@
       "hotness": 10
     },
     {
-      "title": "贺岁档电影片单发布 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVElQdm1uUWxHT3hmQ1A5LVNOSzRlVmotN0NtdnVGWjcxTl8wRUZwMEFMY0pXcHdTS1ZoRWQ1MDdhLW9VMlR0TXlBYk1WU0VnZ3pOR0licWZXT1lMUmR3UzNIaEtpYU1tT0pLZnlMX0lIZW9pODRWUVR2cFlaR203aC1ESy1ncUNxbjFWdA?oc=5",
+      "title": "十四届全国人大常委会第二十六次会议在京举行审议国有资产法草案、刑事诉讼法修正草案等赵乐际主持 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44dUFFMVF5SmVrM3FjZzdHUnlGOGZCQTJMWEhiS2hmazlsbzhObHQ3NkVscTFXZWx2TXhlbzVWbjNvOUNMVHNUQXdhRVJZc2NOTUlmX0ZDbkJ4aWRQZGIyVjFYUFhUWVl3aFlqV1QtSkJRb0JyRWcw?oc=5",
       "source": "Google News 中文",
       "sourceIcon": "🇨🇳",
       "lang": "zh",
       "category": "中国",
-      "publishTime": "2026-12-28T14:00:00.000Z",
-      "summary": "贺岁档电影片单发布  21财经\n迎新消费热潮涌动 节前市场购销两旺  央视网\n贺岁档片单，来了  新浪财经\n光影迎新春！2026贺岁档2027元旦档电影片单发布  搜狐网\n国产贺岁片走过近30年，中国电影如何迎接2027年开门红？  每日经济新闻",
+      "publishTime": "2026-12-28T13:51:12.000Z",
+      "summary": "十四届全国人大常委会第二十六次会议在京举行审议国有资产法草案、刑事诉讼法修正草案等赵乐际主持  新华网\n十四届全国人大常委会第二十六次会议在京举行  人民日报\n刑事诉讼法修正草案二审稿进一步完善诉讼程序  新浪网\n腾讯云：关于youtu-mllm模型升级及切换安排的公告  36kr.com\n刑诉法修改拟完善“查扣冻”检察监督，明确延长拘留期限情形  Jiemian.com",
       "hotness": 10
     },
     {
@@ -1502,17 +1799,6 @@
       "category": "区块链",
       "publishTime": "2026-12-28T13:48:41.000Z",
       "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
-      "hotness": 10
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "sourceIcon": "🪙",
-      "lang": "en",
-      "category": "区块链",
-      "publishTime": "2026-12-28T13:30:05.000Z",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "hotness": 10
     },
     {
@@ -1545,7 +1831,7 @@
       "lang": "en",
       "category": "经济",
       "publishTime": "2026-12-28T13:00:38.000Z",
-      "summary": "2026 was the year that AI changed security forever  Ars Technica\nThe Tech That Was Fixed in 2026, and Tech That Still Needs Fixing  The New York Times\nThe year the big tech backlash got real  The Guardian\nIn 2026, AI agents got better at doing tasks? What comes next?  Science News\nWe Made Five Predi",
+      "summary": "2026 was the year that AI changed security forever  Ars Technica\nThe Tech That Was Fixed in 2026, and Tech That Still Needs Fixing  The New York Times\nThe year the big tech backlash got real  The Guardian\nWe Made Five Predictions About AI in 2026. Here's Our Report Card  Time Magazine\nIn 2026, AI ag",
       "hotness": 10
     },
     {
@@ -1582,17 +1868,6 @@
       "hotness": 10
     },
     {
-      "title": "Delta flight lands safely after midair collision alert triggered in incident involving private jet - CNN",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRkozd2xXaGo2cy1KWEJ6bmg5TktXYUkwd3ZuaVJyOFZIZXZUMDZ1MHpITUxWOTFkWXllZW41VVlnc0p1X3hucnkzbHhodGpxMGpTTVo2MllYbjJUZ0pRQnR3M3JNVUprUTFaaHRTUll5aXZaZ28wZlh4aVpLbUE?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T12:52:36.000Z",
-      "summary": "Delta flight lands safely after midair collision alert triggered in incident involving private jet  CNNSee more headlines & perspectives on Google News",
-      "hotness": 10
-    },
-    {
       "title": "NEEDLES and BEAMS Rework the Tracksuit in orSlow Selvedge Denim",
       "url": "https://hypebeast.com/2026/12/needles-orslow-beams-japan-denim-track-jacket-pant-release-info",
       "source": "Hypebeast",
@@ -1612,6 +1887,28 @@
       "category": "潮流",
       "publishTime": "2026-12-28T12:51:49.000Z",
       "summary": "Summary\nDaidoh has signed agreements to acquire 98.89% of the company behind #FR2The Japanese apparel group is negotiating for the remaining shares ahead of a planned January 29 closing\nDaidoh Limited, the company that runs Brooks Brothers in Japan, is buying into Japanese streetwear. The apparel gr",
+      "hotness": 10
+    },
+    {
+      "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSG9nRjhFMzVlbG9rYXVXNVEyTW4zdkFUX0dmSEt5MDlSWUxmVFFDN193LWhodzVxbVgtNlV1dVV4UjBxR05ZV2U1Nk95c2xXSDl3aGNKaUVob2pzdjk0M3dib2dCb09JM1h2ZzlKQ0tqREdXQ0pCMXJTT0pPVlV2T0lsZmJ5alFBVF9RRjFidmJxYlY4bC1kdHNBT3l2ajM1RGZ3alY4dzJOblFEMjI4?oc=5",
+      "source": "Google News 经济",
+      "sourceIcon": "📊",
+      "lang": "en",
+      "category": "经济",
+      "publishTime": "2026-12-28T12:45:01.000Z",
+      "summary": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It  The Motley Fool\nNvidia stock price in 2030: What a $1,000 investment could be worth  Yahoo Finance\nNvidia may be a coiled spring. Here's how Mike Khouw is trading it  CNBC\nOwn Nvidia? Watch Export Probes, Not The Chip Law  Trefis\n",
+      "hotness": 10
+    },
+    {
+      "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3dBelJIQlNaZGdMOTY4RkNZVzRvbkw5ckRsYTM5OEFWR3hmTVVTQkRUQlZfV0RfdlE1SVhkQ3MyTXdoMFo5QWRHVk81b0UwV1VBd2IzajhTMVhUZERVR19yNFhYOHIxZ0RTcl9nNFRqVFRlU2Zub3lYRGZXbVN6eWZMZi1xX1FWdmpr?oc=5",
+      "source": "Google News Web3",
+      "sourceIcon": "🌐",
+      "lang": "en",
+      "category": "Web3",
+      "publishTime": "2026-12-28T12:40:04.000Z",
+      "summary": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss  Barron's",
       "hotness": 10
     },
     {
@@ -1659,17 +1956,6 @@
       "hotness": 10
     },
     {
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T12:00:19.000Z",
-      "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations\nFrom glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era.\nBut now a growing number of bakers are reaching their wits’ end after being ",
-      "hotness": 10
-    },
-    {
       "title": "The Pixel Tag is almost the best Android tracker around",
       "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
       "source": "The Verge",
@@ -1703,17 +1989,6 @@
       "hotness": 10
     },
     {
-      "title": "Did convicted CEO lose Nevada millions to 'pig-butchering' crypto scam? - The Olympian",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETFF6SUozX0lSNTJIVlRqdkowb2pXVVQxdXdsWm4ybnQzRjZvNEFqSXJheVRZbmV6NWxBUEQ2RkpxSXM0RnVQajk3bHdHUFV1Q1VVZzVvQ0hCcm5oMS00RTVqM1Y?oc=5",
-      "source": "Google News Web3",
-      "sourceIcon": "🌐",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T11:58:00.000Z",
-      "summary": "Did convicted CEO lose Nevada millions to 'pig-butchering' crypto scam?  The Olympian",
-      "hotness": 10
-    },
-    {
       "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
       "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
@@ -1736,17 +2011,6 @@
       "hotness": 10
     },
     {
-      "title": "李强会见泰国总理阿努廷 - 中国共产党新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BYzkya1BlQ2hPcDliYTRaM0RQSDFRSHdtbmZuZVNJRnAwR1lvLW1yX2l0RFFJZFVHcWJLWGNzSTZ1cmROTTVIbjJOR2s1VkVveW5lRURSYUM4UURTcVlYS2ZneWlQMjNKbHc?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T11:31:00.000Z",
-      "summary": "李强会见泰国总理阿努廷  中国共产党新闻网在Google 新闻上查看更多头条新闻和观点",
-      "hotness": 10
-    },
-    {
       "title": "Jarrett Allen Put Up a Double-Double in Converse Chuck Taylors",
       "url": "https://hypebeast.com/2026/12/jarrett-allen-converse-chuck-taylor-all-star-cavaliers-wizards",
       "source": "Hypebeast",
@@ -1766,17 +2030,6 @@
       "category": "潮流",
       "publishTime": "2026-12-28T11:28:14.000Z",
       "summary": "Summary\nNative Union designed six Daruma AirTag cases for Apple Japan, including a rare gold versionThe cases go on sale January 2 for ¥3,800 JPY each while supplies last\nAt eight Apple Stores in Japan, buying an AirTag case will involve a little luck. Starting January 2, shoppers who buy one of Nat",
-      "hotness": 10
-    },
-    {
-      "title": "Is Sam Altman preparing for the AI apocalypse? His fortified California estate revealed - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44eWc5dGNIY2dRVzI2VnZPRGxlRXhDMUxnUmZncF9lSndoSlk5LTY5ejRQc05QTTZFOHBUb0RnVHFBOUEwYkRVNHdVeVdqM2dMVTNZWEtQSGprTHYwb3NYMHlsT29RUnRhTWpjUg?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T11:27:50.000Z",
-      "summary": "Is Sam Altman preparing for the AI apocalypse? His fortified California estate revealed  Ynetnews\nSam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?  The New York Times\nSam Altman's Apparent Doomsday Bunker Reportedly Got Bigger  Gizmodo\n‘We can survive off-grid’: Sam Altman ",
       "hotness": 10
     },
     {
@@ -1835,28 +2088,6 @@
       "hotness": 10
     },
     {
-      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T10:56:26.000Z",
-      "summary": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips  Reuters\nSingapore Charges Megaspeed in Nvidia Chip Diversion Case  The New York Times\nSingapore charges Megaspeed in Nvidia ship case  Yahoo\nSingapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips  WSJ\nFirm once",
-      "hotness": 10
-    },
-    {
-      "title": "《美顺与长生》看片会在京举办 - 人民网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90WUJRaG9fM0I4T19MVktCeDdOeXU0QURkV21ibkNaT3lVVWVCS1dnaXNKSGNYU1ZwUUVHSS1wSk1tbGtTZ3hFY3JYbnFxemx3eU9RMDlXQzFGNFRtWlh4Sm0tQ0ZNYkpN?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T10:39:00.000Z",
-      "summary": "《美顺与长生》看片会在京举办  人民网\n内娱亲友团集体发力，黄轩新剧今晚开播，这阵容确实硬|美顺与长生|黄轩|赵长生|杨子姗_新浪新闻  新浪网\n《美顺与长生》有何看点 烟火气中的温暖现实主义  中华网娱乐\n吉林省取景、吉林籍演员刘浩存主演，吉林籍导演李路执导电视剧即将上线  ThePaper.cn\n今晚开播！卫视34集年代大剧来袭，看完预告我想说：这剧收视要爆  网易新闻客户端",
-      "hotness": 10
-    },
-    {
       "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
       "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
@@ -1865,28 +2096,6 @@
       "category": "区块链",
       "publishTime": "2026-12-28T10:36:35.000Z",
       "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-      "hotness": 10
-    },
-    {
-      "title": "日经指数下挫0.49% 失守6万点大关 - 共同网",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rU3lIeTNmQVJpR0wzTThncVdCYXVvYmZqUE42elRkYkVEa195bFg1em96dTc3TDBzcVl6Y3JfZWVuWkpXSE5jRXdFajJjeW1xd3BfWGd3UQ?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T10:33:47.000Z",
-      "summary": "日经指数下挫0.49% 失守6万点大关  共同网\n受芯片股本周开局疲软影响 韩国综合股价指数跌超1%  新浪网\n日韩股市，双双低开  东方财富\nKOSPI急跌超2%，日经225失守60,000点，SK海力士与铠侠大跌超3%  TradingKey\n机构买入1.9万亿韩元，却因三星电子和SK海力士……韩国KOSPI指数失守5200点  매일경제",
-      "hotness": 10
-    },
-    {
-      "title": "This year AI coding went mainstream. 2027 will be even more disruptive. - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01cGFHQ2N6a1dEeTZmaHJidkxyYl8wc0JET0hpTzNkR3JSMFRGa2c3bHlOMzRmNnpFVUlUYzRnaElWd1p3TDVxSXUxR0g4aGYtWlBjNHR6azF3SEdwaTU4ZFhwRXphUEcwUUNZaDVoeVlsT3BWS3NrOGJR?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T10:30:00.000Z",
-      "summary": "This year AI coding went mainstream. 2027 will be even more disruptive.  Business Insider\nSoftware engineers are having an identity crisis: ‘No one here is writing code anymore’  MarketWatch\nHuman code review may not survive 2027  The New Stack\nIf AI speeds up coding, why don’t companies see real be",
       "hotness": 10
     },
     {
@@ -1909,17 +2118,6 @@
       "category": "国际",
       "publishTime": "2026-12-28T10:14:00.000Z",
       "summary": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
-      "hotness": 10
-    },
-    {
-      "title": "港股大幅回调恒科跌超3% 物理AI概念股“冰火两重天” - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45RVV5c2p5S3d4d2dJMlNkdlczdXFZR0E3anhRZXhNczFHVTM1bm5pcGhIUlZMTmY1a1BBaW9jZW8wNWtKNTJORzdNREZJREFTOEQ5azhGcWdpbVl1QjIzUkdPblhvZw?oc=5",
-      "source": "Google News 中文",
-      "sourceIcon": "🇨🇳",
-      "lang": "zh",
-      "category": "中国",
-      "publishTime": "2026-12-28T10:09:50.000Z",
-      "summary": "港股大幅回调恒科跌超3% 物理AI概念股“冰火两重天”  东方财富在Google 新闻上查看更多头条新闻和观点",
       "hotness": 10
     },
     {
@@ -2030,204 +2228,6 @@
       "category": "潮流",
       "publishTime": "2026-12-28T09:30:52.000Z",
       "summary": "Summary\nTOGA and Tabio reunite for their seventh collaborative sock capsule.The lineup features three unisex styles and a women's-exclusive studded pair.Priced at approx. $15-$53 USD, it drops January 1 via TOGA and later at Tabio.\nTOGA and Tabio are continuing their partnership with a seventh colla",
-      "hotness": 10
-    },
-    {
-      "title": "ADAM ET ROPÉ To Release an Exclusive Muted Yellow Salomon XT-6 GTX",
-      "url": "https://hypebeast.com/2026/12/salomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-28T09:29:55.000Z",
-      "summary": "Name: Salomon for ADAM ET ROPÉ XT-6 GTXColorway: Thyme/Weathered Pine/Arctic WaterSKU: GKA17460MSRP: ¥31,900 JPY (approx. $ USD)Release Date: February 2027Where to Buy: ADAM ET ROPÉSalomon and Japanese retailer ADAM ET ROPÉ have teamed up on an exclusive take on the XT-6 GTX. This particular iterati",
-      "hotness": 10
-    },
-    {
-      "title": "Mukbang: The psychology of watching strangers eat",
-      "url": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "sourceIcon": "🇩🇪",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T09:24:00.000Z",
-      "summary": "From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena.",
-      "hotness": 10
-    },
-    {
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "source": "The Guardian",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T09:07:05.000Z",
-      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve\n\nGet our breaking news email, free app or daily news podcast\n\nExtreme to catastrophic fire conditions are expected for much of Victoria and South Australia on ",
-      "hotness": 10
-    },
-    {
-      "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVlGQkVSTlF6b2RJNU9jdm5ESm5wdm4yN2pBMTc1aTFvSU03T25QeHlocVlkcFMtOFp1R0Z3Tkx4bTV4dFlVSlNvQUJwYy14ZmkzbHdyOWRZaTF6MERKWmNWcDBmNDV2S3FpbmxVV3gzQm5OSUtsT3pHbmh0ZE12ZDRkU0d1U19HeUxXVFZuNjBaZ0pnNUlpTEpLbEM?oc=5",
-      "source": "Google News 经济",
-      "sourceIcon": "📊",
-      "lang": "en",
-      "category": "经济",
-      "publishTime": "2026-12-28T09:04:57.000Z",
-      "summary": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target  Yahoo Finance\nOpenAI’s rocky road to IPO  Financial Times\nNebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash  Yahoo Finance\nOpenAI W",
-      "hotness": 10
-    },
-    {
-      "title": "Germany: 2 dead, several missing after apartment building collapses",
-      "url": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "sourceIcon": "🇩🇪",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T08:53:00.000Z",
-      "summary": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.",
-      "hotness": 10
-    },
-    {
-      "title": "Pelle Pelle Drops the Ultimate Leather Trophy for New York’s 2026 NBA Title",
-      "url": "https://hypebeast.com/2026/12/pelle-pelle-finals-champs-jacket-knicks-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-28T08:48:54.000Z",
-      "summary": "Summary\nPelle Pelle honors the Knicks' 2026 NBA title with a leather jacket.Rhinestone trophy art, a pieced NYC skyline, and sleeve tributes headline four colorways.Sizes XS–4XL are available online for $2,500 USD.\nNew York Knicks waited 53 years for another NBA title, and Pelle Pelle is celebrating",
-      "hotness": 10
-    },
-    {
-      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
-      "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 中文",
-      "sourceIcon": "🇬🇧",
-      "lang": "zh",
-      "category": "国际",
-      "publishTime": "2026-12-28T08:43:50.000Z",
-      "summary": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
-      "hotness": 10
-    },
-    {
-      "title": "Trump threatens Cuba with 'crippling' attack if it retaliates",
-      "url": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "sourceIcon": "🇩🇪",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T08:42:00.000Z",
-      "summary": "Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.",
-      "hotness": 10
-    },
-    {
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "source": "CoinDesk",
-      "sourceIcon": "₿",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T08:35:30.000Z",
-      "summary": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
-      "hotness": 10
-    },
-    {
-      "title": "China warns of crypto mining malware targeting AI developers",
-      "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "sourceIcon": "🪙",
-      "lang": "en",
-      "category": "区块链",
-      "publishTime": "2026-12-28T08:33:45.000Z",
-      "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-      "hotness": 10
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceIcon": "🇬🇧",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T08:29:23.000Z",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "hotness": 10
-    },
-    {
-      "title": "可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？",
-      "url": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 中文",
-      "sourceIcon": "🇬🇧",
-      "lang": "zh",
-      "category": "国际",
-      "publishTime": "2026-12-28T08:28:49.000Z",
-      "summary": "「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。",
-      "hotness": 10
-    },
-    {
-      "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "source": "NPR World",
-      "sourceIcon": "🇺🇸",
-      "lang": "en",
-      "category": "国际",
-      "publishTime": "2026-12-28T08:20:42.000Z",
-      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
-      "hotness": 10
-    },
-    {
-      "title": "The Air Jordan 1 Low OG \"Chinese New Year\" Wraps Its Swoosh in Leather Clouds",
-      "url": "https://hypebeast.com/2026/12/air-jordan-1-low-og-chinese-new-year-tar-palomino-metallic-gold-tar-palomino-metallic-gold-jf1951-020-official-images-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-28T08:14:34.000Z",
-      "summary": "Name: Air Jordan 1 Low OG “Chinese New Year”Colorway: Tar/Palomino-Metallic Gold Tar/Palomino-Metallic GoldSKU: JF1951-020MSRP: $175 USDRelease Date: February 6Where to Buy: NikeJordan Brand is continuing its annual Lunar New Year series with the Air Jordan 1 Low OG \"Chinese New Year,\" celebrating t",
-      "hotness": 10
-    },
-    {
-      "title": "The Nike Zoom Vomero 5 \"Pink Spell\" Doesn't Even Spare the Midsole",
-      "url": "https://hypebeast.com/2026/12/nike-zoom-vomero-5-pink-spell-ir4327-600-release-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-28T08:05:18.000Z",
-      "summary": "Name: Nike Zoom Vomero 5 “Pink Spell”Colorway: Pink Spell/Black-White-ChromeSKU: IR4327-600MSRP: $170 USDRelease Date: Spring 2027Where to Buy: NikeThe Nike Zoom Vomero 5 \"Pink Spell\" commits to a single color from the laces down to the midsole. Expected in Spring 2027 in women's sizing, the pair of",
-      "hotness": 10
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Makes Disney the First Studio To Hit $6 Billion USD at the 2026 Global Box Office",
-      "url": "https://hypebeast.com/2026/12/avengers-doomsday-makes-disney-the-first-studio-to-hit-6-billion-usd-at-the-2026-global-box-office",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-28T08:05:13.000Z",
-      "summary": "Summary\nDisney is the first studio to earn more than $6 billion USD at the global box office in 2026'Avengers: Doomsday' pushed the total over the line after a record $365.3 million USD domestic opening weekend'Toy Story 5,' 'The Devil Wears Prada 2' and 'Hoppers' also delivered major results for th",
-      "hotness": 10
-    },
-    {
-      "title": "‘Black Clove’ Final Season Is Officially in Production",
-      "url": "https://hypebeast.com/2026/12/black-clover-final-season-anime-in-production-studio-pierrot-info",
-      "source": "Hypebeast",
-      "sourceIcon": "🔥",
-      "lang": "en",
-      "category": "潮流",
-      "publishTime": "2026-12-28T07:58:36.000Z",
-      "summary": "Summary\nBlack Clover's Final Season anime officially enters production following Season 2’s finale.Studio Pierrot will continue to helm animation for the upcoming installment.A fresh teaser visual depicts Asta in hakama beneath falling maple leaves in Hinokuni.\nBlack Clover is officially heading int",
-      "hotness": 10
-    },
-    {
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "source": "CoinDesk",
-      "sourceIcon": "₿",
-      "lang": "en",
-      "category": "Web3",
-      "publishTime": "2026-12-28T07:54:30.000Z",
-      "summary": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
       "hotness": 10
     }
   ]
